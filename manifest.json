@@ -1,0 +1,11 @@
+{
+  "kind": "world",
+  "formatVersion": 1,
+  "worldId": "pinecone-spring",
+  "name": "松果谷初始小镇·生活侧面试验版",
+  "seedId": "pinecone-starter-v2",
+  "seedVersion": 2,
+  "seedStatus": "provisional",
+  "seedDigest": "e76a4a22eeefdc72f11754835b80b10ac2a33f5dbf5b654139f16e38c017f3c8",
+  "initializedAt": "2026-12-15T15:56:22.141Z"
+}
