@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "day": 0,
+  "day": 1,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 0,
+  "dayOfSeason": 1,
   "weather": "晴",
   "residents": [
     {
@@ -48,7 +48,31 @@
       "description": "小镇居民常路过的广场，木牌旁挂着几串旧风铃，边上有长椅；适合停步、歇脚或分享手边的小发现。"
     }
   ],
-  "relationships": [],
-  "history": [],
+  "relationships": [
+    {
+      "residentAId": "lina",
+      "residentBId": "otto",
+      "score": 1
+    }
+  ],
+  "history": [
+    {
+      "day": 1,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 1,
+      "weather": "晴",
+      "type": "pair",
+      "title": "形状不太规整的那一盘",
+      "summary": "奥托在面包店门口停脚，问今天第一炉里有没有能拿着边走边吃的那种面包。莉娜从窗边小桌那边抬头，指了指刚单独摆出来的一小盘不太规整的饼干：“这盘长得歪一点，你尝一块，看看味道留不留得住。”奥托掰了一块嚼完，说照样是香的，莉娜便笑着把盘子留在窗边的桌上，又回头看了一眼它的形状。",
+      "residentIds": [
+        "lina",
+        "otto"
+      ],
+      "placeIds": [
+        "bakery"
+      ]
+    }
+  ],
   "note": null
 }
