@@ -6,9 +6,8 @@ on:
     branches: [main]
     paths: ['daily-illustrations/*.png', 'reports/*.md', 'state/world.json', 'assets/**', 'engine.lock', '.github/workflows/pages.yml']
 permissions:
-  contents: read
+  contents: write
   pages: write
-  id-token: write
 concurrency:
   group: town-pages
   cancel-in-progress: false
@@ -16,9 +15,6 @@ jobs:
   deploy:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v6
         with:
@@ -28,8 +24,23 @@ jobs:
       - uses: ./world/.github/actions/engine
       - working-directory: engine
         run: node scripts/publish.ts --data-root "$DATA_ROOT" --world "$WORLD_ID" --output ../dist
-      - uses: actions/upload-pages-artifact@v5
+      - uses: actions/checkout@v6
         with:
-          path: dist
-      - id: deploy
-        uses: actions/deploy-pages@v5
+          ref: gh-pages
+          path: published
+      - name: Publish only the generated site
+        run: |
+          touch dist/.nojekyll
+          git -C world rev-parse HEAD > dist/revision.txt
+          rsync -a --delete --exclude='/.git' dist/ published/
+          cd published
+          git add -A
+          if ! git diff --cached --quiet; then
+            git -c user.name=Pinecone -c user.email=workflow@pinecone.local commit -m "Publish $(cat revision.txt)"
+            git push origin HEAD:gh-pages
+          fi
+      # Pushes authenticated by GITHUB_TOKEN do not trigger a Pages build.
+      - name: Request the branch build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

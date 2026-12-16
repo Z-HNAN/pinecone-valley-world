@@ -6,7 +6,7 @@
 
 ## 首次启用
 
-- 在仓库 Settings → Pages 选择 GitHub Actions。若套餐不支持私有仓库 Pages，先核查全部历史再决定是否公开。运行 Town Pages 即可单独发布。
+- Pages 从本仓库 gh-pages 分支根目录发布。Town Pages 读取 main，将网站产物同步到 gh-pages 并请求构建。不要手工修改产物。线上 revision.txt 对应发布的世界提交。
 - 确认没有其他调度推进本世界后，在 Settings → Secrets and variables → Actions 中保存 DEEPSEEK_API_KEY。缺密钥时定时任务在占用时段前退出。暂停时将 Actions 变量 ENABLED 设为 false，恢复时设为 true，未设置默认开启。
 - 升级提案需要 Settings → Actions → General 允许 GitHub Actions 创建 PR。每周二检查稳定版本，也可手工运行 Check engine releases。校验三天 mock 和站点构建后才提出 PR。合并前检查来源、兼容性与锁定 SHA。若受限可直接为 engine.lock 提交升级 PR，等待 World compatibility。
 
