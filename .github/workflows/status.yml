@@ -1,0 +1,32 @@
+name: World status
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  status:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Check configuration without generating a day
+        env:
+          KEY_CONFIGURED: ${{ secrets.DEEPSEEK_API_KEY != '' }}
+          SCHEDULE_ALLOWED: ${{ vars.ENABLED != 'false' }}
+          PAGES_ENABLED: ${{ github.event.repository.has_pages }}
+        run: |
+          {
+            echo "### 松果谷运行状态"
+            echo "- 调度开关允许运行：$SCHEDULE_ALLOWED"
+            echo "- 已配置模型密钥（未校验有效性）：$KEY_CONFIGURED"
+            echo "- 已开启 Pages：$PAGES_ENABLED"
+            echo "- 引擎版本：$(jq -r .version engine.lock)"
+            echo "- 上次成功推进：$(jq -r '.lastSuccessfulRunAt // "暂无"' runs/automation.json)"
+            echo "- 运行状态：$(jq -r .status runs/automation.json)"
+            echo "- 连续未完成次数：$(if test -f runs/heartbeat; then awk '{print $2}' runs/heartbeat; else echo 0; fi)"
+            echo '~~~json'
+            node scripts/art-status.mjs
+            echo '~~~'
+          } | tee -a "$GITHUB_STEP_SUMMARY"
