@@ -3,3 +3,8 @@ runs/.automation-lock/
 runs/pending-day.json
 runs/.pending-day-*.tmp
 *.tmp-*
+
+.env
+.env.*
+private/
+*.pem
