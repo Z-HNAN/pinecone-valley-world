@@ -1,6 +1,8 @@
-# 松果谷 · pinecone-spring
+# 松果谷 · 春日小镇
 
-[小镇手记](https://z-hnan.github.io/pinecone-valley-world/) · [运行记录](../../actions) · [插画协作](AGENTS.md)
+**[进入春日小镇 ↗](https://z-hnan.github.io/pinecone-valley-world/)** · [日历](https://z-hnan.github.io/pinecone-valley-world/#days) · [画廊](https://z-hnan.github.io/pinecone-valley-world/#art) · [松果谷宇宙](https://z-hnan.github.io/pinecone-valley/#universe) · [引擎主页](https://z-hnan.github.io/pinecone-valley/)
+
+[运行记录](https://github.com/Z-HNAN/pinecone-valley-world/actions) · [插画协作](AGENTS.md)
 
 世界事实保存在 state/world.json。每次从 main 完整存档继续。engine.lock 固定 [引擎](https://github.com/Z-HNAN/pinecone-valley) 的发布版本与提交。最初的 checkpoints 分支仅供归档。
 
