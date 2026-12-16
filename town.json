@@ -1,8 +1,8 @@
 {
-  "day": 0,
+  "day": 1,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 0,
+  "dayOfSeason": 1,
   "weather": "晴",
   "residents": [
     {
@@ -47,6 +47,19 @@
       "description": "小镇居民常路过的广场，木牌旁挂着几串旧风铃，边上有长椅；适合停步、歇脚或分享手边的小发现。"
     }
   ],
-  "relationships": [],
-  "stories": []
+  "relationships": [
+    {
+      "residentAId": "lina",
+      "residentBId": "otto",
+      "score": 1
+    }
+  ],
+  "stories": [
+    {
+      "day": 1,
+      "title": "形状不太规整的那一盘",
+      "weather": "晴",
+      "file": "day-001.md"
+    }
+  ]
 }
