@@ -1,0 +1,24 @@
+name: Load pinned engine
+description: Prepare a world checkout under the ID in its manifest
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v6
+      with:
+        node-version: 24
+    - id: lock
+      shell: bash
+      run: |
+        sha=$(jq -er '.sha | select(test("^[a-f0-9]{40}$"))' world/engine.lock)
+        echo "sha=$sha" >> "$GITHUB_OUTPUT"
+        id=$(jq -er '.worldId | select(test("^[a-z0-9]+(-[a-z0-9]+)*$"))' world/manifest.json)
+        mkdir -p data/worlds
+        ln -s "$GITHUB_WORKSPACE/world" "data/worlds/$id"
+        echo "WORLD_ID=$id" >> "$GITHUB_ENV"
+        echo "DATA_ROOT=$GITHUB_WORKSPACE/data" >> "$GITHUB_ENV"
+    - uses: actions/checkout@v6
+      with:
+        repository: Z-HNAN/pinecone-valley
+        ref: ${{ steps.lock.outputs.sha }}
+        path: engine
+        persist-credentials: false

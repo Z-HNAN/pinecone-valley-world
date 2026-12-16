@@ -1,0 +1,58 @@
+name: Valley
+on:
+  schedule:
+    - cron: '7 4,10,16,22 * * *'
+  workflow_dispatch:
+    inputs:
+      action:
+        type: choice
+        options: ['1', '2', '3', skip]
+        required: true
+      ticket:
+        description: Ticket from runs/inbox.json
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: valley-live
+  cancel-in-progress: false
+jobs:
+  world:
+    if: github.ref == 'refs/heads/main' && github.run_attempt == 1 && (github.event_name == 'workflow_dispatch' || vars.ENABLED != 'false')
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          path: world
+          ref: main
+      - uses: ./world/.github/actions/engine
+      - name: Run scheduled day or record a decision
+        working-directory: engine
+        env:
+          ACTION: ${{ inputs.action || 'tick' }}
+          REVIEW_TICKET: ${{ inputs.ticket }}
+          DEEPSEEK_API_KEY: ${{ github.event_name == 'schedule' && secrets.DEEPSEEK_API_KEY || '' }}
+        run: |
+          if [[ "$ACTION" == tick ]]; then
+            : "${DEEPSEEK_API_KEY:?Set the world Actions secret first}"
+            export LLM_MODE=real
+          else
+            export LLM_MODE=mock
+          fi
+          config=../world/world.config.json
+          NOTE_AFTER_WORLD_DAYS=$(jq -er .reviewEveryDays "$config")
+          REVIEW_POLICY=$(jq -er .reviewPolicy "$config")
+          REVIEW_HOURS=$(jq -er .reviewTimeoutHours "$config")
+          export NOTE_AFTER_WORLD_DAYS REVIEW_POLICY REVIEW_HOURS
+          bash cloud/live.sh
+  pages:
+    needs: world
+    uses: ./.github/workflows/pages.yml
+    permissions:
+      contents: read
+      pages: write
+      id-token: write

@@ -1,0 +1,35 @@
+name: Town Pages
+on:
+  workflow_call:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['daily-illustrations/*.png', 'reports/*.md', 'state/world.json', 'assets/**', 'engine.lock', '.github/workflows/pages.yml']
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: town-pages
+  cancel-in-progress: false
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          path: world
+          persist-credentials: false
+      - uses: ./world/.github/actions/engine
+      - working-directory: engine
+        run: node scripts/publish.ts --data-root "$DATA_ROOT" --world "$WORLD_ID" --output ../dist
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+      - id: deploy
+        uses: actions/deploy-pages@v5

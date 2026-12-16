@@ -1,0 +1,68 @@
+name: Check engine releases
+on:
+  schedule:
+    - cron: '23 3 * * 2'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: engine-upgrade
+jobs:
+  check:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.release.outputs.version }}
+      sha: ${{ steps.release.outputs.sha }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          path: world
+          persist-credentials: false
+          fetch-depth: 0
+      - id: release
+        run: |
+          git ls-remote --tags --refs https://github.com/Z-HNAN/pinecone-valley.git > tags
+          latest=$(awk '$2 ~ /^refs\/tags\/v[0-9]+\.[0-9]+\.[0-9]+$/ {sub("refs/tags/","",$2); print $2}' tags | sort -V | tail -1)
+          current=$(jq -er .version world/engine.lock)
+          [[ -n "$latest" ]]
+          if [[ "$latest" == "$current" || $(printf '%s\n' "$latest" "$current" | sort -V | tail -1) != "$latest" ]]; then exit 0; fi
+          git init -q candidate
+          git -C candidate fetch -q --depth=1 https://github.com/Z-HNAN/pinecone-valley.git "refs/tags/$latest"
+          sha=$(git -C candidate rev-parse 'FETCH_HEAD^{commit}')
+          jq -nc --arg version "$latest" --arg sha "$sha" '{version:$version,sha:$sha}' > world/engine.lock
+          echo "version=$latest" >> "$GITHUB_OUTPUT"
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+      - if: steps.release.outputs.version
+        uses: ./world/.github/actions/engine
+      - if: steps.release.outputs.version
+        working-directory: engine
+        run: |
+          node scripts/simulate.ts --from-world ../world --days 3
+          node scripts/publish.ts --data-root "$DATA_ROOT" --world "$WORLD_ID" --output ../dist
+  propose:
+    needs: check
+    if: needs.check.outputs.version
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - env:
+          VERSION: ${{ needs.check.outputs.version }}
+          SHA: ${{ needs.check.outputs.sha }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          [[ "$VERSION" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ && "$SHA" =~ ^[a-f0-9]{40}$ ]]
+          branch="engine/$VERSION"
+          if [[ -n $(gh pr list --state all --head "$branch" --json number --jq '.[].number') ]]; then exit 0; fi
+          if ! git ls-remote --exit-code --heads origin "$branch"; then
+            git switch -c "$branch"
+            jq -nc --arg version "$VERSION" --arg sha "$SHA" '{version:$version,sha:$sha}' > engine.lock
+            git add engine.lock
+            git -c user.name=Pinecone -c user.email=workflow@pinecone.local commit -m "Pin engine $VERSION"
+            git push origin "$branch"
+          fi
+          gh pr create --base main --head "$branch" --title "升级引擎 $VERSION" --body "已在临时副本通过三天 mock 和网站构建。合并前核对 engine.lock 和提交 $SHA。"

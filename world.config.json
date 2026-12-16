@@ -1,0 +1,5 @@
+{
+  "reviewEveryDays": 10,
+  "reviewTimeoutHours": 48,
+  "reviewPolicy": "interest"
+}

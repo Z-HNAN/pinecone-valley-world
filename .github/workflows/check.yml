@@ -1,0 +1,19 @@
+name: World compatibility
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          path: world
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: ./world/.github/actions/engine
+      - run: node world/scripts/art-status.mjs
+      - working-directory: engine
+        run: |
+          node scripts/publish.ts --data-root "$DATA_ROOT" --world "$WORLD_ID" --output ../dist
+          node scripts/simulate.ts --from-world ../world --days 2
