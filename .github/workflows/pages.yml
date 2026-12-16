@@ -32,7 +32,8 @@ jobs:
         run: |
           touch dist/.nojekyll
           git -C world rev-parse HEAD > dist/revision.txt
-          rsync -a --delete --exclude='/.git' dist/ published/
+          rsync -a --checksum --delete --exclude='/.git' dist/ published/
+          cmp dist/revision.txt published/revision.txt
           cd published
           git add -A
           if ! git diff --cached --quiet; then
