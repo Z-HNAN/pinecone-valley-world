@@ -39,8 +39,25 @@ jobs:
             git -c user.name=Pinecone -c user.email=workflow@pinecone.local commit -m "Publish $(cat revision.txt)"
             git push origin HEAD:gh-pages
           fi
-      # Pushes authenticated by GITHUB_TOKEN do not trigger a Pages build.
-      - name: Request the branch build
+      - name: Verify Pages build for the published commit
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+        run: |
+          sha=$(git -C published rev-parse HEAD)
+          builds="repos/$GITHUB_REPOSITORY/pages/builds"
+          # Allow GitHub to queue the branch build before requesting one explicitly.
+          sleep 6
+          latest=$(gh api "$builds/latest")
+          if ! jq -e --arg sha "$sha" '.commit == $sha and (.status == "built" or .status == "building" or .status == "queued")' <<< "$latest" >/dev/null; then
+            gh api -X POST "$builds"
+          fi
+          for attempt in {1..24}; do
+            sleep 5
+            latest=$(gh api "$builds/latest")
+            if jq -e --arg sha "$sha" '.commit == $sha and .status == "built"' <<< "$latest" >/dev/null; then
+              echo "Pages built $sha"
+              exit 0
+            fi
+          done
+          echo "::error::Pages did not finish building $sha within two minutes"
+          exit 1
