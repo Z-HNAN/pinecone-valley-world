@@ -1,9 +1,9 @@
 {
-  "day": 3,
+  "day": 4,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 3,
-  "weather": "薄雾",
+  "dayOfSeason": 4,
+  "weather": "晴",
   "residents": [
     {
       "id": "momo",
@@ -52,6 +52,11 @@
       "residentAId": "lina",
       "residentBId": "otto",
       "score": 1
+    },
+    {
+      "residentAId": "lina",
+      "residentBId": "momo",
+      "score": 1
     }
   ],
   "stories": [
@@ -72,6 +77,12 @@
       "title": "只响了半声的那串",
       "weather": "薄雾",
       "file": "day-003.md"
+    },
+    {
+      "day": 4,
+      "title": "烤得深一点的那几块",
+      "weather": "晴",
+      "file": "day-004.md"
     }
   ]
 }
