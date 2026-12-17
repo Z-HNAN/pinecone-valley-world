@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "day": 1,
+  "day": 2,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 1,
-  "weather": "晴",
+  "dayOfSeason": 2,
+  "weather": "小雨",
   "residents": [
     {
       "id": "momo",
@@ -71,6 +71,22 @@
       ],
       "placeIds": [
         "bakery"
+      ]
+    },
+    {
+      "day": 2,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 2,
+      "weather": "小雨",
+      "type": "solo",
+      "title": "雨点在河面上画出的圈",
+      "summary": "小狐空着手沿河边草地走了一小段，雨落在浅水上，一圈圈散开又淡去，她蹲下来数同一块石头旁连着散开的几个圈。湿滑的平石她远远绕过去，只把鞋尖踩在干一点的草上，心里觉得今天不带笔记本也刚好。",
+      "residentIds": [
+        "momo"
+      ],
+      "placeIds": [
+        "riverside"
       ]
     }
   ],
