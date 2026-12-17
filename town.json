@@ -1,9 +1,9 @@
 {
-  "day": 1,
+  "day": 2,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 1,
-  "weather": "晴",
+  "dayOfSeason": 2,
+  "weather": "小雨",
   "residents": [
     {
       "id": "momo",
@@ -60,6 +60,12 @@
       "title": "形状不太规整的那一盘",
       "weather": "晴",
       "file": "day-001.md"
+    },
+    {
+      "day": 2,
+      "title": "雨点在河面上画出的圈",
+      "weather": "小雨",
+      "file": "day-002.md"
     }
   ]
 }
