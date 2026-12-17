@@ -1,9 +1,9 @@
 {
-  "day": 2,
+  "day": 3,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 2,
-  "weather": "小雨",
+  "dayOfSeason": 3,
+  "weather": "薄雾",
   "residents": [
     {
       "id": "momo",
@@ -66,6 +66,12 @@
       "title": "雨点在河面上画出的圈",
       "weather": "小雨",
       "file": "day-002.md"
+    },
+    {
+      "day": 3,
+      "title": "只响了半声的那串",
+      "weather": "薄雾",
+      "file": "day-003.md"
     }
   ]
 }
