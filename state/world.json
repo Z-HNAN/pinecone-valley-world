@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "day": 3,
+  "day": 4,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 3,
-  "weather": "薄雾",
+  "dayOfSeason": 4,
+  "weather": "晴",
   "residents": [
     {
       "id": "momo",
@@ -52,6 +52,11 @@
     {
       "residentAId": "lina",
       "residentBId": "otto",
+      "score": 1
+    },
+    {
+      "residentAId": "lina",
+      "residentBId": "momo",
       "score": 1
     }
   ],
@@ -103,6 +108,23 @@
       ],
       "placeIds": [
         "windbell_square"
+      ]
+    },
+    {
+      "day": 4,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 4,
+      "weather": "晴",
+      "type": "pair",
+      "title": "烤得深一点的那几块",
+      "summary": "小狐空着手走进面包店，在窗边小桌旁坐下，指着陈列角那一小堆烤得颜色偏深的小块问：“这种边角还有吗？我偏喜欢这一层味道。”莉娜抬起头，愣了一下才说，那几块她一直当成火候没匀，随手捡出来留着，还没人问过；她拿小碟把那些小块拨到一起放到小狐面前，说：“那你替我尝尝，看看是不是真的不苦。”说完自己也多看了一眼那碟边角。",
+      "residentIds": [
+        "momo",
+        "lina"
+      ],
+      "placeIds": [
+        "bakery"
       ]
     }
   ],

@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "day": 4,
+  "year": 1,
+  "season": "spring",
+  "dayOfSeason": 4,
+  "weather": "晴",
+  "residents": [
+    {
+      "id": "momo",
+      "name": "小狐",
+      "species": "狐狸",
+      "personality": "好奇、慢热、喜欢留意细微变化",
+      "job": "自然物收集者",
+      "description": "会收集自然物，但不是每天都要带东西回去。旧笔记本只是偶尔使用的工具；也喜欢空手散步、听别人说小事，或在一个舒服的地方坐一会儿。"
+    },
+    {
+      "id": "lina",
+      "name": "莉娜",
+      "species": "兔子",
+      "personality": "温柔、认真、稍微有点完美主义",
+      "job": "面包店店主",
+      "description": "经营小镇的面包店，做食物时细心，但歇下来也会出去走走、尝别人的小点心，或和邻居交换一天里的小发现。"
+    },
+    {
+      "id": "otto",
+      "name": "奥托",
+      "species": "河狸",
+      "personality": "健谈、手巧、喜欢修东西",
+      "job": "木匠",
+      "description": "是手巧的木匠，但并非每天都修东西。工作之外喜欢尝新点心、和熟人聊几句，也愿意在河边消磨一段没有安排的时间。"
+    }
+  ],
+  "places": [
+    {
+      "id": "riverside",
+      "name": "河边",
+      "description": "小镇边缘的浅河，岸边有草地与可坐的平石；可以散步、玩水边小游戏或短暂歇脚，雨后石面可能湿滑。"
+    },
+    {
+      "id": "bakery",
+      "name": "面包店",
+      "description": "莉娜经营的小面包店，有操作台、窗边小桌和朴素的陈列；除了做面包，也适合吃点心、歇脚或短暂交谈。"
+    },
+    {
+      "id": "windbell_square",
+      "name": "风铃广场",
+      "description": "小镇居民常路过的广场，木牌旁挂着几串旧风铃，边上有长椅；适合停步、歇脚或分享手边的小发现。"
+    }
+  ],
+  "relationships": [
+    {
+      "residentAId": "lina",
+      "residentBId": "otto",
+      "score": 1
+    },
+    {
+      "residentAId": "lina",
+      "residentBId": "momo",
+      "score": 1
+    }
+  ],
+  "history": [
+    {
+      "day": 1,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 1,
+      "weather": "晴",
+      "type": "pair",
+      "title": "形状不太规整的那一盘",
+      "summary": "奥托在面包店门口停脚，问今天第一炉里有没有能拿着边走边吃的那种面包。莉娜从窗边小桌那边抬头，指了指刚单独摆出来的一小盘不太规整的饼干：“这盘长得歪一点，你尝一块，看看味道留不留得住。”奥托掰了一块嚼完，说照样是香的，莉娜便笑着把盘子留在窗边的桌上，又回头看了一眼它的形状。",
+      "residentIds": [
+        "lina",
+        "otto"
+      ],
+      "placeIds": [
+        "bakery"
+      ]
+    },
+    {
+      "day": 2,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 2,
+      "weather": "小雨",
+      "type": "solo",
+      "title": "雨点在河面上画出的圈",
+      "summary": "小狐空着手沿河边草地走了一小段，雨落在浅水上，一圈圈散开又淡去，她蹲下来数同一块石头旁连着散开的几个圈。湿滑的平石她远远绕过去，只把鞋尖踩在干一点的草上，心里觉得今天不带笔记本也刚好。",
+      "residentIds": [
+        "momo"
+      ],
+      "placeIds": [
+        "riverside"
+      ]
+    },
+    {
+      "day": 3,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 3,
+      "weather": "薄雾",
+      "type": "solo",
+      "title": "只响了半声的那串",
+      "summary": "薄雾把风铃的声音压得又闷又近，小狐在风铃广场的长椅上坐了一会儿，先只是听雾里的几串旧铃落在什么音上。她忍不住伸手轻碰最短的那串，它只擦出半声就停了，凑近才看见挂绳磨得起毛、细了一圈。她把手收回来，心里记了一句：“这绳大概该换了。”",
+      "residentIds": [
+        "momo"
+      ],
+      "placeIds": [
+        "windbell_square"
+      ]
+    },
+    {
+      "day": 4,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 4,
+      "weather": "晴",
+      "type": "pair",
+      "title": "烤得深一点的那几块",
+      "summary": "小狐空着手走进面包店，在窗边小桌旁坐下，指着陈列角那一小堆烤得颜色偏深的小块问：“这种边角还有吗？我偏喜欢这一层味道。”莉娜抬起头，愣了一下才说，那几块她一直当成火候没匀，随手捡出来留着，还没人问过；她拿小碟把那些小块拨到一起放到小狐面前，说：“那你替我尝尝，看看是不是真的不苦。”说完自己也多看了一眼那碟边角。",
+      "residentIds": [
+        "momo",
+        "lina"
+      ],
+      "placeIds": [
+        "bakery"
+      ]
+    }
+  ],
+  "note": null
+}
