@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "day": 2,
+  "day": 3,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 2,
-  "weather": "小雨",
+  "dayOfSeason": 3,
+  "weather": "薄雾",
   "residents": [
     {
       "id": "momo",
@@ -87,6 +87,22 @@
       ],
       "placeIds": [
         "riverside"
+      ]
+    },
+    {
+      "day": 3,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 3,
+      "weather": "薄雾",
+      "type": "solo",
+      "title": "只响了半声的那串",
+      "summary": "薄雾把风铃的声音压得又闷又近，小狐在风铃广场的长椅上坐了一会儿，先只是听雾里的几串旧铃落在什么音上。她忍不住伸手轻碰最短的那串，它只擦出半声就停了，凑近才看见挂绳磨得起毛、细了一圈。她把手收回来，心里记了一句：“这绳大概该换了。”",
+      "residentIds": [
+        "momo"
+      ],
+      "placeIds": [
+        "windbell_square"
       ]
     }
   ],
