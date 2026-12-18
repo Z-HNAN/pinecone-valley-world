@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "day": 5,
+  "day": 6,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 5,
-  "weather": "多云",
+  "dayOfSeason": 6,
+  "weather": "晴",
   "residents": [
     {
       "id": "momo",
@@ -62,7 +62,7 @@
     {
       "residentAId": "momo",
       "residentBId": "otto",
-      "score": 1
+      "score": 2
     }
   ],
   "history": [
@@ -147,6 +147,23 @@
       ],
       "placeIds": [
         "riverside"
+      ]
+    },
+    {
+      "day": 6,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 6,
+      "weather": "晴",
+      "type": "pair",
+      "title": "靠背朝太阳的那一头暖",
+      "summary": "奥托把外套叠成方块垫在脑后，先问旁边的小狐：“靠背你摸过了吗，暖不暖？”小狐松开按在木牌立柱上的手，把手掌贴到靠背朝太阳的那一头，说这头暖，坐面反倒凉一点。奥托便往那头挪过去靠好，说躺上一会儿就够，风铃响成什么样也不用去数。",
+      "residentIds": [
+        "momo",
+        "otto"
+      ],
+      "placeIds": [
+        "windbell_square"
       ]
     }
   ],
