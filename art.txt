@@ -1,2 +1,6 @@
 day-001.png
 day-002.png
+day-003.png
+day-004.png
+day-005.png
+day-006.png
