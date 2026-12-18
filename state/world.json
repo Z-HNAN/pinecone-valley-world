@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "day": 6,
+  "day": 7,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 6,
-  "weather": "晴",
+  "dayOfSeason": 7,
+  "weather": "多云",
   "residents": [
     {
       "id": "momo",
@@ -160,6 +160,22 @@
       "summary": "奥托把外套叠成方块垫在脑后，先问旁边的小狐：“靠背你摸过了吗，暖不暖？”小狐松开按在木牌立柱上的手，把手掌贴到靠背朝太阳的那一头，说这头暖，坐面反倒凉一点。奥托便往那头挪过去靠好，说躺上一会儿就够，风铃响成什么样也不用去数。",
       "residentIds": [
         "momo",
+        "otto"
+      ],
+      "placeIds": [
+        "windbell_square"
+      ]
+    },
+    {
+      "day": 7,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 7,
+      "weather": "多云",
+      "type": "solo",
+      "title": "长椅上半袋南瓜子",
+      "summary": "奥托在风铃广场的长椅上坐下，捏开纸袋倒出一小堆炒南瓜子在掌心，一颗一颗剥着吃，壳收在另一只手里。嚼到第二颗他朝空处点点头：“咸淡正好。”剥到一半他估了估袋里剩下的量，把袋口折了两道收好，想着莉娜歇下来爱尝别人的小点心，这点得给她留着。",
+      "residentIds": [
         "otto"
       ],
       "placeIds": [
