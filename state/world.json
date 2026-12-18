@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "day": 4,
+  "day": 5,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 4,
-  "weather": "晴",
+  "dayOfSeason": 5,
+  "weather": "多云",
   "residents": [
     {
       "id": "momo",
@@ -57,6 +57,11 @@
     {
       "residentAId": "lina",
       "residentBId": "momo",
+      "score": 1
+    },
+    {
+      "residentAId": "momo",
+      "residentBId": "otto",
       "score": 1
     }
   ],
@@ -125,6 +130,23 @@
       ],
       "placeIds": [
         "bakery"
+      ]
+    },
+    {
+      "day": 5,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 5,
+      "weather": "多云",
+      "type": "pair",
+      "title": "三下，然后五下",
+      "summary": "奥托在河边蹲下挑了几颗扁一点的小石子，试着打水漂，小狐坐在旁边那块晾干的平石上替他数：“三下……这回五下。”奥托甩了甩手上的水，瞥见她手里那几块颜色偏深的小块，问是不是烤过了头。小狐说凉了以后不苦，嚼到最后反而有点甜，让他自己拿一块尝；奥托接过去咬了半块，点点头说：“看着像糊了，吃着是香的。”",
+      "residentIds": [
+        "momo",
+        "otto"
+      ],
+      "placeIds": [
+        "riverside"
       ]
     }
   ],
