@@ -1,9 +1,9 @@
 {
-  "day": 5,
+  "day": 6,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 5,
-  "weather": "多云",
+  "dayOfSeason": 6,
+  "weather": "晴",
   "residents": [
     {
       "id": "momo",
@@ -61,7 +61,7 @@
     {
       "residentAId": "momo",
       "residentBId": "otto",
-      "score": 1
+      "score": 2
     }
   ],
   "stories": [
@@ -94,6 +94,12 @@
       "title": "三下，然后五下",
       "weather": "多云",
       "file": "day-005.md"
+    },
+    {
+      "day": 6,
+      "title": "靠背朝太阳的那一头暖",
+      "weather": "晴",
+      "file": "day-006.md"
     }
   ]
 }
