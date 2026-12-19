@@ -1,9 +1,9 @@
 {
-  "day": 7,
+  "day": 8,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 7,
-  "weather": "多云",
+  "dayOfSeason": 8,
+  "weather": "晴",
   "residents": [
     {
       "id": "momo",
@@ -106,6 +106,12 @@
       "title": "长椅上半袋南瓜子",
       "weather": "多云",
       "file": "day-007.md"
+    },
+    {
+      "day": 8,
+      "title": "水只到脚踝那一下",
+      "weather": "晴",
+      "file": "day-008.md"
     }
   ]
 }
