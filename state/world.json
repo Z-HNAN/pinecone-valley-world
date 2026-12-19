@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "day": 10,
+  "day": 11,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 10,
+  "dayOfSeason": 11,
   "weather": "小雨",
   "residents": [
     {
@@ -230,7 +230,34 @@
       "placeIds": [
         "windbell_square"
       ]
+    },
+    {
+      "day": 11,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 11,
+      "weather": "小雨",
+      "type": "solo",
+      "title": "碟子里那两片沾着雨水的青草",
+      "summary": "小雨里，莉娜把门口踩湿的脚垫提到檐下抖了两下，回来时顺手在台阶边的缝里摘了两片沾水的青草叶，放进窗边桌上的空碟。收拾案板时，她捏起一片在指间捻了捻，凑近闻了闻，轻声说：“比面团的味道细多了。”她没有把叶子丢进面盆，只把碟子挪到窗边，让这点气味留在手边。",
+      "residentIds": [
+        "lina"
+      ],
+      "placeIds": [
+        "bakery"
+      ]
     }
   ],
-  "note": null
+  "note": {
+    "type": "resident_interest",
+    "status": "pending",
+    "createdDay": 10,
+    "targetDay": 14,
+    "title": "窗边的一点青草气",
+    "content": "雨天里，莉娜从门外带回了一点潮湿叶子的气味，忽然意识到有些清淡的草木香或许能和面包的暖香相处得很好。这个念头还不成配方，只是让她开始更留意路边不起眼的气味。",
+    "payload": {
+      "residentId": "lina",
+      "interest": "雨后草木气味与谷物、面团香气的搭配"
+    }
+  }
 }
