@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "day": 8,
+  "day": 9,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 8,
-  "weather": "晴",
+  "dayOfSeason": 9,
+  "weather": "小雨",
   "residents": [
     {
       "id": "momo",
@@ -52,7 +52,7 @@
     {
       "residentAId": "lina",
       "residentBId": "otto",
-      "score": 1
+      "score": 2
     },
     {
       "residentAId": "lina",
@@ -196,6 +196,23 @@
       ],
       "placeIds": [
         "riverside"
+      ]
+    },
+    {
+      "day": 9,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 9,
+      "weather": "小雨",
+      "type": "pair",
+      "title": "檐下抖掉的那半袋南瓜子",
+      "summary": "奥托在面包店的屋檐下抖了抖肩上的水，把揣了一路的纸袋摸出来放到窗边小桌上：“那天在广场剥剩的，说好了留给你尝。”莉娜捏起一颗剥开，嚼完把壳收进掌心，笑着说：“咸淡正好，下雨天嘴里缺的就是这个味。”两人在窗边的小桌旁坐下，等这一阵雨小下来。",
+      "residentIds": [
+        "otto",
+        "lina"
+      ],
+      "placeIds": [
+        "bakery"
       ]
     }
   ],
