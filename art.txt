@@ -4,3 +4,7 @@ day-003.png
 day-004.png
 day-005.png
 day-006.png
+day-007.png
+day-008.png
+day-009.png
+day-010.png
