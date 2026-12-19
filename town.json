@@ -1,9 +1,9 @@
 {
-  "day": 8,
+  "day": 9,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 8,
-  "weather": "晴",
+  "dayOfSeason": 9,
+  "weather": "小雨",
   "residents": [
     {
       "id": "momo",
@@ -51,7 +51,7 @@
     {
       "residentAId": "lina",
       "residentBId": "otto",
-      "score": 1
+      "score": 2
     },
     {
       "residentAId": "lina",
@@ -112,6 +112,12 @@
       "title": "水只到脚踝那一下",
       "weather": "晴",
       "file": "day-008.md"
+    },
+    {
+      "day": 9,
+      "title": "檐下抖掉的那半袋南瓜子",
+      "weather": "小雨",
+      "file": "day-009.md"
     }
   ]
 }
