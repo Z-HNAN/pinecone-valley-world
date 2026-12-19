@@ -2,6 +2,6 @@
   "formatVersion": 1,
   "lastCompletedDay": 10,
   "lastSuccessfulRunAt": "2026-12-19T15:27:06.098Z",
-  "lastNoteResolvedDay": 0,
-  "status": "waiting_note"
+  "lastNoteResolvedDay": 10,
+  "status": "running"
 }

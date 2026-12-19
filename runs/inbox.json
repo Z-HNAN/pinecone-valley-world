@@ -3,75 +3,7 @@
     "formatVersion": 1,
     "lastCompletedDay": 10,
     "lastSuccessfulRunAt": "2026-12-19T15:27:06.098Z",
-    "lastNoteResolvedDay": 0,
-    "status": "waiting_note"
-  },
-  "proposal": {
-    "worldId": "pinecone-spring",
-    "baseDay": 10,
-    "candidates": [
-      {
-        "name": "风铃广场旁的半檐廊",
-        "reason": "当前只有三个地点且尚无群体事件。一个小而开放的避雨檐廊能让居民在雨天自然停脚、收伞或并坐片刻，为两人以上的偶遇提供交集，而不必强行安排活动。",
-        "note": {
-          "type": "new_place",
-          "status": "pending",
-          "createdDay": 10,
-          "targetDay": 13,
-          "title": "通往河边的那段旧檐",
-          "content": "风铃广场通往河边的短檐下，原先摆杂物的角落被渐渐腾空，露出能避雨的一小块干地和一条窄凳。路过的人开始知道，雨急时可以在这里慢半拍再走。",
-          "payload": {
-            "place": {
-              "id": "half_eaves_corridor",
-              "name": "半檐廊",
-              "description": "风铃广场通往河边的一小段旧檐廊，檐下有窄凳和几枚空钉钩；能挡住斜雨，留出一小块干燥的落脚处，适合短暂停步、收伞或随意聊几句。"
-            }
-          }
-        }
-      },
-      {
-        "name": "慢热的修伞匠阿栗",
-        "reason": "增加一名居民可以缓解现有三人组合的重复，也为面包店、广场和河边提供新的自然交集。修伞的手艺在春雨时节贴近日常生活，人物本身不承担大型支线。",
-        "note": {
-          "type": "new_resident",
-          "status": "pending",
-          "createdDay": 10,
-          "targetDay": 15,
-          "title": "伞骨间的一小截线",
-          "content": "有人说起镇上来了位不太赶时间的刺猬匠人，雨停后偶尔能在广场或面包店附近看见一只修好的旧伞。他先安静地认路、认人，熟悉之后才会慢慢多聊几句。",
-          "payload": {
-            "resident": {
-              "id": "ali",
-              "name": "阿栗",
-              "species": "刺猬",
-              "personality": "沉稳、慢热、善于倾听，熟悉后会冒出几句简短的笑话",
-              "job": "修伞匠",
-              "description": "做些修伞、补帆布包和整理旧扣件的零活，不把活计排得太满。喜欢观察旧物留下的磨痕，也愿意坐一会儿听别人讲当天遇到的小事；手艺细致，但不会主动替别人决定什么。",
-              "interests": [
-                "旧物上的使用痕迹",
-                "雨落在不同材质上的轻重声"
-              ]
-            }
-          }
-        }
-      },
-      {
-        "name": "莉娜对草木气味的兴致",
-        "reason": "莉娜近期出现次数偏少，与小狐的关系也较低。让她对雨后草木气味与食物香气的关系产生宽泛兴趣，可与小狐留意自然物的习惯和奥托的味觉好奇自然相接，又不会限定成固定行为。",
-        "note": {
-          "type": "resident_interest",
-          "status": "pending",
-          "createdDay": 10,
-          "targetDay": 14,
-          "title": "窗边的一点青草气",
-          "content": "雨天里，莉娜从门外带回了一点潮湿叶子的气味，忽然意识到有些清淡的草木香或许能和面包的暖香相处得很好。这个念头还不成配方，只是让她开始更留意路边不起眼的气味。",
-          "payload": {
-            "residentId": "lina",
-            "interest": "雨后草木气味与谷物、面团香气的搭配"
-          }
-        }
-      }
-    ]
-  },
-  "ticket": "b9a62bfc8dbf2234"
+    "lastNoteResolvedDay": 10,
+    "status": "running"
+  }
 }

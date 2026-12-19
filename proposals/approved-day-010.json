@@ -1,0 +1,17 @@
+{
+  "worldId": "pinecone-spring",
+  "baseDay": 10,
+  "index": 2,
+  "note": {
+    "type": "resident_interest",
+    "status": "pending",
+    "createdDay": 10,
+    "targetDay": 14,
+    "title": "窗边的一点青草气",
+    "content": "雨天里，莉娜从门外带回了一点潮湿叶子的气味，忽然意识到有些清淡的草木香或许能和面包的暖香相处得很好。这个念头还不成配方，只是让她开始更留意路边不起眼的气味。",
+    "payload": {
+      "residentId": "lina",
+      "interest": "雨后草木气味与谷物、面团香气的搭配"
+    }
+  }
+}
