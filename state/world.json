@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "day": 9,
+  "day": 10,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 9,
+  "dayOfSeason": 10,
   "weather": "小雨",
   "residents": [
     {
@@ -213,6 +213,22 @@
       ],
       "placeIds": [
         "bakery"
+      ]
+    },
+    {
+      "day": 10,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 10,
+      "weather": "小雨",
+      "type": "solo",
+      "title": "长椅上擦出来的那一小块干地",
+      "summary": "小狐从兜里摸出平时带着的那块干抹布，把风铃广场长椅靠屋檐那一头的水抹开，木面上湿色摊得更深，随后把抹布折好搭在椅背上。她坐到另一头，听雨点落在木牌上断断续续的响，坐下去时还轻轻压了压：“不晃。”",
+      "residentIds": [
+        "momo"
+      ],
+      "placeIds": [
+        "windbell_square"
       ]
     }
   ],
