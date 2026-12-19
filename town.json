@@ -1,8 +1,8 @@
 {
-  "day": 9,
+  "day": 10,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 9,
+  "dayOfSeason": 10,
   "weather": "小雨",
   "residents": [
     {
@@ -118,6 +118,12 @@
       "title": "檐下抖掉的那半袋南瓜子",
       "weather": "小雨",
       "file": "day-009.md"
+    },
+    {
+      "day": 10,
+      "title": "长椅上擦出来的那一小块干地",
+      "weather": "小雨",
+      "file": "day-010.md"
     }
   ]
 }
