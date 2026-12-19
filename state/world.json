@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "day": 7,
+  "day": 8,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 7,
-  "weather": "多云",
+  "dayOfSeason": 8,
+  "weather": "晴",
   "residents": [
     {
       "id": "momo",
@@ -180,6 +180,22 @@
       ],
       "placeIds": [
         "windbell_square"
+      ]
+    },
+    {
+      "day": 8,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 8,
+      "weather": "晴",
+      "type": "solo",
+      "title": "水只到脚踝那一下",
+      "summary": "河边的草地晒干了大半，小狐脱了鞋，把脚探进浅水里走了两步就笑着缩回来：“凉，可脚底倒舒服。”上岸后她坐在干草上晒太阳，看见河面比前两天低，岸边露出的扁石子比先前多了一层，便想着回头得跟奥托说一声。",
+      "residentIds": [
+        "momo"
+      ],
+      "placeIds": [
+        "riverside"
       ]
     }
   ],
