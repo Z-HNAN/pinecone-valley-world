@@ -1,4 +1,26 @@
 {
+  "festivals": [
+    {
+      "day": 11,
+      "name": "邻里日",
+      "custom": "邀请最近少碰面的邻居一起做一件平常小事"
+    },
+    {
+      "day": 17,
+      "name": "河畔集市",
+      "custom": "在河边摆出自制或收藏的小物，居民可以交换、借用或只逛逛"
+    },
+    {
+      "day": 14,
+      "name": "百家宴",
+      "custom": "邻居各带一点吃的凑成一桌，没空做菜的人也能帮忙或作客"
+    },
+    {
+      "day": 21,
+      "name": "冬日赠礼节",
+      "custom": "根据亲历的小事为邻居准备一份合心意的小礼物，不要求回礼"
+    }
+  ],
   "day": 11,
   "year": 1,
   "season": "spring",
@@ -69,66 +91,137 @@
       "day": 1,
       "title": "形状不太规整的那一盘",
       "weather": "晴",
+      "residentIds": [
+        "lina",
+        "otto"
+      ],
+      "placeIds": [
+        "bakery"
+      ],
       "file": "day-001.md"
     },
     {
       "day": 2,
       "title": "雨点在河面上画出的圈",
       "weather": "小雨",
+      "residentIds": [
+        "momo"
+      ],
+      "placeIds": [
+        "riverside"
+      ],
       "file": "day-002.md"
     },
     {
       "day": 3,
       "title": "只响了半声的那串",
       "weather": "薄雾",
+      "residentIds": [
+        "momo"
+      ],
+      "placeIds": [
+        "windbell_square"
+      ],
       "file": "day-003.md"
     },
     {
       "day": 4,
       "title": "烤得深一点的那几块",
       "weather": "晴",
+      "residentIds": [
+        "momo",
+        "lina"
+      ],
+      "placeIds": [
+        "bakery"
+      ],
       "file": "day-004.md"
     },
     {
       "day": 5,
       "title": "三下，然后五下",
       "weather": "多云",
+      "residentIds": [
+        "momo",
+        "otto"
+      ],
+      "placeIds": [
+        "riverside"
+      ],
       "file": "day-005.md"
     },
     {
       "day": 6,
       "title": "靠背朝太阳的那一头暖",
       "weather": "晴",
+      "residentIds": [
+        "momo",
+        "otto"
+      ],
+      "placeIds": [
+        "windbell_square"
+      ],
       "file": "day-006.md"
     },
     {
       "day": 7,
       "title": "长椅上半袋南瓜子",
       "weather": "多云",
+      "residentIds": [
+        "otto"
+      ],
+      "placeIds": [
+        "windbell_square"
+      ],
       "file": "day-007.md"
     },
     {
       "day": 8,
       "title": "水只到脚踝那一下",
       "weather": "晴",
+      "residentIds": [
+        "momo"
+      ],
+      "placeIds": [
+        "riverside"
+      ],
       "file": "day-008.md"
     },
     {
       "day": 9,
       "title": "檐下抖掉的那半袋南瓜子",
       "weather": "小雨",
+      "residentIds": [
+        "otto",
+        "lina"
+      ],
+      "placeIds": [
+        "bakery"
+      ],
       "file": "day-009.md"
     },
     {
       "day": 10,
       "title": "长椅上擦出来的那一小块干地",
       "weather": "小雨",
+      "residentIds": [
+        "momo"
+      ],
+      "placeIds": [
+        "windbell_square"
+      ],
       "file": "day-010.md"
     },
     {
       "day": 11,
       "title": "碟子里那两片沾着雨水的青草",
       "weather": "小雨",
+      "residentIds": [
+        "lina"
+      ],
+      "placeIds": [
+        "bakery"
+      ],
       "file": "day-011.md"
     }
   ]
