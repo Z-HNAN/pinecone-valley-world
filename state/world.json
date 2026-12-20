@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "day": 12,
+  "day": 13,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 12,
-  "weather": "多云",
+  "dayOfSeason": 13,
+  "weather": "晴",
   "residents": [
     {
       "id": "momo",
@@ -52,7 +52,7 @@
     {
       "residentAId": "lina",
       "residentBId": "otto",
-      "score": 2
+      "score": 3
     },
     {
       "residentAId": "lina",
@@ -262,6 +262,23 @@
       ],
       "placeIds": [
         "riverside"
+      ]
+    },
+    {
+      "day": 13,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 13,
+      "weather": "晴",
+      "type": "pair",
+      "title": "托住铃身的那一小会儿",
+      "summary": "风铃广场的长椅上，奥托把最短的那串旧铃解下来，膝头摊着麻绳和小刀，一圈圈把新绳绕到挂绳上；莉娜坐在另一头，慢慢掰着刚出炉的小圆面包。绕到最后一圈，奥托请她帮忙托住铃身：“松手时轻点，看它响起来还闷不闷。”莉娜托稳再松开，短铃清清脆了一声，她答：“这回亮堂，不像刚才那样哑着。”",
+      "residentIds": [
+        "lina",
+        "otto"
+      ],
+      "placeIds": [
+        "windbell_square"
       ]
     }
   ],
