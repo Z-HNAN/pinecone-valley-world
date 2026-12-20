@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "day": 11,
+  "day": 12,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 11,
-  "weather": "小雨",
+  "dayOfSeason": 12,
+  "weather": "多云",
   "residents": [
     {
       "id": "momo",
@@ -62,7 +62,7 @@
     {
       "residentAId": "momo",
       "residentBId": "otto",
-      "score": 2
+      "score": 3
     }
   ],
   "history": [
@@ -245,6 +245,23 @@
       ],
       "placeIds": [
         "bakery"
+      ]
+    },
+    {
+      "day": 12,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 12,
+      "weather": "多云",
+      "type": "pair",
+      "title": "茶还温着的那半杯",
+      "summary": "小狐把抹布摊在干草地上，正要坐下来等风；奥托提着壶过来在旁边平石上坐下，倒了小半杯温茶搁到她手边：“先喝一口，凉了就走味。”她本想说等抹布晾干再喝，还是先捧起了杯子，说起水退后岸边又多露出一小片扁石子；奥托顺着她指的方向看了看，说：“我就是来看这个的。”",
+      "residentIds": [
+        "momo",
+        "otto"
+      ],
+      "placeIds": [
+        "riverside"
       ]
     }
   ],
