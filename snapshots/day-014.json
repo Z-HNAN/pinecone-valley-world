@@ -1,0 +1,305 @@
+{
+  "schemaVersion": 1,
+  "day": 14,
+  "year": 1,
+  "season": "spring",
+  "dayOfSeason": 14,
+  "weather": "多云",
+  "residents": [
+    {
+      "id": "momo",
+      "name": "小狐",
+      "species": "狐狸",
+      "personality": "好奇、慢热、喜欢留意细微变化",
+      "job": "自然物收集者",
+      "description": "会收集自然物，但不是每天都要带东西回去。旧笔记本只是偶尔使用的工具；也喜欢空手散步、听别人说小事，或在一个舒服的地方坐一会儿。"
+    },
+    {
+      "id": "lina",
+      "name": "莉娜",
+      "species": "兔子",
+      "personality": "温柔、认真、稍微有点完美主义",
+      "job": "面包店店主",
+      "description": "经营小镇的面包店，做食物时细心，但歇下来也会出去走走、尝别人的小点心，或和邻居交换一天里的小发现。",
+      "interests": [
+        "雨后草木气味与谷物、面团香气的搭配"
+      ]
+    },
+    {
+      "id": "otto",
+      "name": "奥托",
+      "species": "河狸",
+      "personality": "健谈、手巧、喜欢修东西",
+      "job": "木匠",
+      "description": "是手巧的木匠，但并非每天都修东西。工作之外喜欢尝新点心、和熟人聊几句，也愿意在河边消磨一段没有安排的时间。"
+    }
+  ],
+  "places": [
+    {
+      "id": "riverside",
+      "name": "河边",
+      "description": "小镇边缘的浅河，岸边有草地与可坐的平石；可以散步、玩水边小游戏或短暂歇脚，雨后石面可能湿滑。"
+    },
+    {
+      "id": "bakery",
+      "name": "面包店",
+      "description": "莉娜经营的小面包店，有操作台、窗边小桌和朴素的陈列；除了做面包，也适合吃点心、歇脚或短暂交谈。"
+    },
+    {
+      "id": "windbell_square",
+      "name": "风铃广场",
+      "description": "小镇居民常路过的广场，木牌旁挂着几串旧风铃，边上有长椅；适合停步、歇脚或分享手边的小发现。"
+    }
+  ],
+  "relationships": [
+    {
+      "residentAId": "lina",
+      "residentBId": "otto",
+      "score": 3
+    },
+    {
+      "residentAId": "lina",
+      "residentBId": "momo",
+      "score": 1
+    },
+    {
+      "residentAId": "momo",
+      "residentBId": "otto",
+      "score": 3
+    }
+  ],
+  "history": [
+    {
+      "day": 1,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 1,
+      "weather": "晴",
+      "type": "pair",
+      "title": "形状不太规整的那一盘",
+      "summary": "奥托在面包店门口停脚，问今天第一炉里有没有能拿着边走边吃的那种面包。莉娜从窗边小桌那边抬头，指了指刚单独摆出来的一小盘不太规整的饼干：“这盘长得歪一点，你尝一块，看看味道留不留得住。”奥托掰了一块嚼完，说照样是香的，莉娜便笑着把盘子留在窗边的桌上，又回头看了一眼它的形状。",
+      "residentIds": [
+        "lina",
+        "otto"
+      ],
+      "placeIds": [
+        "bakery"
+      ]
+    },
+    {
+      "day": 2,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 2,
+      "weather": "小雨",
+      "type": "solo",
+      "title": "雨点在河面上画出的圈",
+      "summary": "小狐空着手沿河边草地走了一小段，雨落在浅水上，一圈圈散开又淡去，她蹲下来数同一块石头旁连着散开的几个圈。湿滑的平石她远远绕过去，只把鞋尖踩在干一点的草上，心里觉得今天不带笔记本也刚好。",
+      "residentIds": [
+        "momo"
+      ],
+      "placeIds": [
+        "riverside"
+      ]
+    },
+    {
+      "day": 3,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 3,
+      "weather": "薄雾",
+      "type": "solo",
+      "title": "只响了半声的那串",
+      "summary": "薄雾把风铃的声音压得又闷又近，小狐在风铃广场的长椅上坐了一会儿，先只是听雾里的几串旧铃落在什么音上。她忍不住伸手轻碰最短的那串，它只擦出半声就停了，凑近才看见挂绳磨得起毛、细了一圈。她把手收回来，心里记了一句：“这绳大概该换了。”",
+      "residentIds": [
+        "momo"
+      ],
+      "placeIds": [
+        "windbell_square"
+      ]
+    },
+    {
+      "day": 4,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 4,
+      "weather": "晴",
+      "type": "pair",
+      "title": "烤得深一点的那几块",
+      "summary": "小狐空着手走进面包店，在窗边小桌旁坐下，指着陈列角那一小堆烤得颜色偏深的小块问：“这种边角还有吗？我偏喜欢这一层味道。”莉娜抬起头，愣了一下才说，那几块她一直当成火候没匀，随手捡出来留着，还没人问过；她拿小碟把那些小块拨到一起放到小狐面前，说：“那你替我尝尝，看看是不是真的不苦。”说完自己也多看了一眼那碟边角。",
+      "residentIds": [
+        "momo",
+        "lina"
+      ],
+      "placeIds": [
+        "bakery"
+      ]
+    },
+    {
+      "day": 5,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 5,
+      "weather": "多云",
+      "type": "pair",
+      "title": "三下，然后五下",
+      "summary": "奥托在河边蹲下挑了几颗扁一点的小石子，试着打水漂，小狐坐在旁边那块晾干的平石上替他数：“三下……这回五下。”奥托甩了甩手上的水，瞥见她手里那几块颜色偏深的小块，问是不是烤过了头。小狐说凉了以后不苦，嚼到最后反而有点甜，让他自己拿一块尝；奥托接过去咬了半块，点点头说：“看着像糊了，吃着是香的。”",
+      "residentIds": [
+        "momo",
+        "otto"
+      ],
+      "placeIds": [
+        "riverside"
+      ]
+    },
+    {
+      "day": 6,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 6,
+      "weather": "晴",
+      "type": "pair",
+      "title": "靠背朝太阳的那一头暖",
+      "summary": "奥托把外套叠成方块垫在脑后，先问旁边的小狐：“靠背你摸过了吗，暖不暖？”小狐松开按在木牌立柱上的手，把手掌贴到靠背朝太阳的那一头，说这头暖，坐面反倒凉一点。奥托便往那头挪过去靠好，说躺上一会儿就够，风铃响成什么样也不用去数。",
+      "residentIds": [
+        "momo",
+        "otto"
+      ],
+      "placeIds": [
+        "windbell_square"
+      ]
+    },
+    {
+      "day": 7,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 7,
+      "weather": "多云",
+      "type": "solo",
+      "title": "长椅上半袋南瓜子",
+      "summary": "奥托在风铃广场的长椅上坐下，捏开纸袋倒出一小堆炒南瓜子在掌心，一颗一颗剥着吃，壳收在另一只手里。嚼到第二颗他朝空处点点头：“咸淡正好。”剥到一半他估了估袋里剩下的量，把袋口折了两道收好，想着莉娜歇下来爱尝别人的小点心，这点得给她留着。",
+      "residentIds": [
+        "otto"
+      ],
+      "placeIds": [
+        "windbell_square"
+      ]
+    },
+    {
+      "day": 8,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 8,
+      "weather": "晴",
+      "type": "solo",
+      "title": "水只到脚踝那一下",
+      "summary": "河边的草地晒干了大半，小狐脱了鞋，把脚探进浅水里走了两步就笑着缩回来：“凉，可脚底倒舒服。”上岸后她坐在干草上晒太阳，看见河面比前两天低，岸边露出的扁石子比先前多了一层，便想着回头得跟奥托说一声。",
+      "residentIds": [
+        "momo"
+      ],
+      "placeIds": [
+        "riverside"
+      ]
+    },
+    {
+      "day": 9,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 9,
+      "weather": "小雨",
+      "type": "pair",
+      "title": "檐下抖掉的那半袋南瓜子",
+      "summary": "奥托在面包店的屋檐下抖了抖肩上的水，把揣了一路的纸袋摸出来放到窗边小桌上：“那天在广场剥剩的，说好了留给你尝。”莉娜捏起一颗剥开，嚼完把壳收进掌心，笑着说：“咸淡正好，下雨天嘴里缺的就是这个味。”两人在窗边的小桌旁坐下，等这一阵雨小下来。",
+      "residentIds": [
+        "otto",
+        "lina"
+      ],
+      "placeIds": [
+        "bakery"
+      ]
+    },
+    {
+      "day": 10,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 10,
+      "weather": "小雨",
+      "type": "solo",
+      "title": "长椅上擦出来的那一小块干地",
+      "summary": "小狐从兜里摸出平时带着的那块干抹布，把风铃广场长椅靠屋檐那一头的水抹开，木面上湿色摊得更深，随后把抹布折好搭在椅背上。她坐到另一头，听雨点落在木牌上断断续续的响，坐下去时还轻轻压了压：“不晃。”",
+      "residentIds": [
+        "momo"
+      ],
+      "placeIds": [
+        "windbell_square"
+      ]
+    },
+    {
+      "day": 11,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 11,
+      "weather": "小雨",
+      "type": "solo",
+      "title": "碟子里那两片沾着雨水的青草",
+      "summary": "小雨里，莉娜把门口踩湿的脚垫提到檐下抖了两下，回来时顺手在台阶边的缝里摘了两片沾水的青草叶，放进窗边桌上的空碟。收拾案板时，她捏起一片在指间捻了捻，凑近闻了闻，轻声说：“比面团的味道细多了。”她没有把叶子丢进面盆，只把碟子挪到窗边，让这点气味留在手边。",
+      "residentIds": [
+        "lina"
+      ],
+      "placeIds": [
+        "bakery"
+      ]
+    },
+    {
+      "day": 12,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 12,
+      "weather": "多云",
+      "type": "pair",
+      "title": "茶还温着的那半杯",
+      "summary": "小狐把抹布摊在干草地上，正要坐下来等风；奥托提着壶过来在旁边平石上坐下，倒了小半杯温茶搁到她手边：“先喝一口，凉了就走味。”她本想说等抹布晾干再喝，还是先捧起了杯子，说起水退后岸边又多露出一小片扁石子；奥托顺着她指的方向看了看，说：“我就是来看这个的。”",
+      "residentIds": [
+        "momo",
+        "otto"
+      ],
+      "placeIds": [
+        "riverside"
+      ]
+    },
+    {
+      "day": 13,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 13,
+      "weather": "晴",
+      "type": "pair",
+      "title": "托住铃身的那一小会儿",
+      "summary": "风铃广场的长椅上，奥托把最短的那串旧铃解下来，膝头摊着麻绳和小刀，一圈圈把新绳绕到挂绳上；莉娜坐在另一头，慢慢掰着刚出炉的小圆面包。绕到最后一圈，奥托请她帮忙托住铃身：“松手时轻点，看它响起来还闷不闷。”莉娜托稳再松开，短铃清清脆了一声，她答：“这回亮堂，不像刚才那样哑着。”",
+      "residentIds": [
+        "lina",
+        "otto"
+      ],
+      "placeIds": [
+        "windbell_square"
+      ]
+    },
+    {
+      "day": 14,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 14,
+      "weather": "多云",
+      "type": "solo",
+      "title": "掰开半个凑到碟口的那一下",
+      "summary": "莉娜把裹了一夜的湿布摊开，两片青草已经软塌，颜色也深了些，她捻起一片凑到鼻尖：“这片还留着点青气，那片只剩水味了。”她把留着味的那片放进窗边空碟，等第一炉小圆面包出炉，掰开半个，把还冒热气的断面停在碟口上方慢慢吸了口气。暖香先上来，草气跟在后面，很淡，但确实还在，她顺手把碟子往炉边挪近了一点。",
+      "residentIds": [
+        "lina"
+      ],
+      "placeIds": [
+        "bakery"
+      ]
+    }
+  ],
+  "note": null
+}

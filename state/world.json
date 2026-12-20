@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "day": 13,
+  "day": 14,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 13,
-  "weather": "晴",
+  "dayOfSeason": 14,
+  "weather": "多云",
   "residents": [
     {
       "id": "momo",
@@ -20,7 +20,10 @@
       "species": "兔子",
       "personality": "温柔、认真、稍微有点完美主义",
       "job": "面包店店主",
-      "description": "经营小镇的面包店，做食物时细心，但歇下来也会出去走走、尝别人的小点心，或和邻居交换一天里的小发现。"
+      "description": "经营小镇的面包店，做食物时细心，但歇下来也会出去走走、尝别人的小点心，或和邻居交换一天里的小发现。",
+      "interests": [
+        "雨后草木气味与谷物、面团香气的搭配"
+      ]
     },
     {
       "id": "otto",
@@ -280,18 +283,23 @@
       "placeIds": [
         "windbell_square"
       ]
+    },
+    {
+      "day": 14,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 14,
+      "weather": "多云",
+      "type": "solo",
+      "title": "掰开半个凑到碟口的那一下",
+      "summary": "莉娜把裹了一夜的湿布摊开，两片青草已经软塌，颜色也深了些，她捻起一片凑到鼻尖：“这片还留着点青气，那片只剩水味了。”她把留着味的那片放进窗边空碟，等第一炉小圆面包出炉，掰开半个，把还冒热气的断面停在碟口上方慢慢吸了口气。暖香先上来，草气跟在后面，很淡，但确实还在，她顺手把碟子往炉边挪近了一点。",
+      "residentIds": [
+        "lina"
+      ],
+      "placeIds": [
+        "bakery"
+      ]
     }
   ],
-  "note": {
-    "type": "resident_interest",
-    "status": "pending",
-    "createdDay": 10,
-    "targetDay": 14,
-    "title": "窗边的一点青草气",
-    "content": "雨天里，莉娜从门外带回了一点潮湿叶子的气味，忽然意识到有些清淡的草木香或许能和面包的暖香相处得很好。这个念头还不成配方，只是让她开始更留意路边不起眼的气味。",
-    "payload": {
-      "residentId": "lina",
-      "interest": "雨后草木气味与谷物、面团香气的搭配"
-    }
-  }
+  "note": null
 }
