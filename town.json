@@ -21,11 +21,11 @@
       "custom": "根据亲历的小事为邻居准备一份合心意的小礼物，不要求回礼"
     }
   ],
-  "day": 13,
+  "day": 14,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 13,
-  "weather": "晴",
+  "dayOfSeason": 14,
+  "weather": "多云",
   "residents": [
     {
       "id": "momo",
@@ -41,7 +41,10 @@
       "species": "兔子",
       "personality": "温柔、认真、稍微有点完美主义",
       "job": "面包店店主",
-      "description": "经营小镇的面包店，做食物时细心，但歇下来也会出去走走、尝别人的小点心，或和邻居交换一天里的小发现。"
+      "description": "经营小镇的面包店，做食物时细心，但歇下来也会出去走走、尝别人的小点心，或和邻居交换一天里的小发现。",
+      "interests": [
+        "雨后草木气味与谷物、面团香气的搭配"
+      ]
     },
     {
       "id": "otto",
@@ -249,6 +252,18 @@
         "windbell_square"
       ],
       "file": "day-013.md"
+    },
+    {
+      "day": 14,
+      "title": "掰开半个凑到碟口的那一下",
+      "weather": "多云",
+      "residentIds": [
+        "lina"
+      ],
+      "placeIds": [
+        "bakery"
+      ],
+      "file": "day-014.md"
     }
   ]
 }
