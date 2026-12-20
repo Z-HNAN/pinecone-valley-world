@@ -21,11 +21,11 @@
       "custom": "根据亲历的小事为邻居准备一份合心意的小礼物，不要求回礼"
     }
   ],
-  "day": 12,
+  "day": 13,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 12,
-  "weather": "多云",
+  "dayOfSeason": 13,
+  "weather": "晴",
   "residents": [
     {
       "id": "momo",
@@ -73,7 +73,7 @@
     {
       "residentAId": "lina",
       "residentBId": "otto",
-      "score": 2
+      "score": 3
     },
     {
       "residentAId": "lina",
@@ -236,6 +236,19 @@
         "riverside"
       ],
       "file": "day-012.md"
+    },
+    {
+      "day": 13,
+      "title": "托住铃身的那一小会儿",
+      "weather": "晴",
+      "residentIds": [
+        "lina",
+        "otto"
+      ],
+      "placeIds": [
+        "windbell_square"
+      ],
+      "file": "day-013.md"
     }
   ]
 }
