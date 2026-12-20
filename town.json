@@ -21,11 +21,11 @@
       "custom": "根据亲历的小事为邻居准备一份合心意的小礼物，不要求回礼"
     }
   ],
-  "day": 11,
+  "day": 12,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 11,
-  "weather": "小雨",
+  "dayOfSeason": 12,
+  "weather": "多云",
   "residents": [
     {
       "id": "momo",
@@ -83,7 +83,7 @@
     {
       "residentAId": "momo",
       "residentBId": "otto",
-      "score": 2
+      "score": 3
     }
   ],
   "stories": [
@@ -223,6 +223,19 @@
         "bakery"
       ],
       "file": "day-011.md"
+    },
+    {
+      "day": 12,
+      "title": "茶还温着的那半杯",
+      "weather": "多云",
+      "residentIds": [
+        "momo",
+        "otto"
+      ],
+      "placeIds": [
+        "riverside"
+      ],
+      "file": "day-012.md"
     }
   ]
 }
