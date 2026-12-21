@@ -21,11 +21,11 @@
       "custom": "根据亲历的小事为邻居准备一份合心意的小礼物，不要求回礼"
     }
   ],
-  "day": 14,
+  "day": 15,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 14,
-  "weather": "多云",
+  "dayOfSeason": 15,
+  "weather": "薄雾",
   "residents": [
     {
       "id": "momo",
@@ -264,6 +264,18 @@
         "bakery"
       ],
       "file": "day-014.md"
+    },
+    {
+      "day": 15,
+      "title": "退两步、凑近，各听一次短铃",
+      "weather": "薄雾",
+      "residentIds": [
+        "lina"
+      ],
+      "placeIds": [
+        "windbell_square"
+      ],
+      "file": "day-015.md"
     }
   ]
 }
