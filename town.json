@@ -21,10 +21,10 @@
       "custom": "根据亲历的小事为邻居准备一份合心意的小礼物，不要求回礼"
     }
   ],
-  "day": 16,
+  "day": 17,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 16,
+  "dayOfSeason": 17,
   "weather": "薄雾",
   "residents": [
     {
@@ -289,6 +289,18 @@
         "bakery"
       ],
       "file": "day-016.md"
+    },
+    {
+      "day": 17,
+      "title": "草茎间那张挂满雾水的网",
+      "weather": "薄雾",
+      "residentIds": [
+        "momo"
+      ],
+      "placeIds": [
+        "riverside"
+      ],
+      "file": "day-017.md"
     }
   ]
 }
