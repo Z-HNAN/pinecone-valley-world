@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "day": 14,
+  "day": 15,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 14,
-  "weather": "多云",
+  "dayOfSeason": 15,
+  "weather": "薄雾",
   "residents": [
     {
       "id": "momo",
@@ -298,6 +298,23 @@
       ],
       "placeIds": [
         "bakery"
+      ]
+    },
+    {
+      "day": 15,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 15,
+      "weather": "薄雾",
+      "type": "solo",
+      "story": "goal",
+      "title": "退两步、凑近，各听一次短铃",
+      "summary": "第一炉面包出炉后，莉娜趁空档走到风铃广场，站到那串短铃前先退两步听，又凑到伸手可及的地方再听，想弄清雾气是不是把铃音压闷了。她把手背轻轻挡在铃侧，听了两次后小声说：“凑近才听得清，跟那天不太一样。”她想着回头得跟奥托说一声雾里铃的样子。",
+      "residentIds": [
+        "lina"
+      ],
+      "placeIds": [
+        "windbell_square"
       ]
     }
   ],
