@@ -8,3 +8,9 @@ day-007.png
 day-008.png
 day-009.png
 day-010.png
+day-011.png
+day-012.png
+day-013.png
+day-014.png
+day-015.png
+day-016.png
