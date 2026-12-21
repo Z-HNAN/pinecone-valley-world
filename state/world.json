@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "day": 16,
+  "day": 17,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 16,
+  "dayOfSeason": 17,
   "weather": "薄雾",
   "residents": [
     {
@@ -333,6 +333,22 @@
       ],
       "placeIds": [
         "bakery"
+      ]
+    },
+    {
+      "day": 17,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 17,
+      "weather": "薄雾",
+      "type": "solo",
+      "title": "草茎间那张挂满雾水的网",
+      "summary": "雾还没散，小狐沿河岸草地走到那几块平石旁，在一丛草茎之间看见一张蛛网，细丝上挂着一串雾水，越往下越沉，最底下一颗把丝压得弯了。她蹲着不碰，只把手掌虚虚挡在网侧看了一阵，轻声说：“这么重，怎么就没掉。”起身时她心里掠过那句话——雾把声音裹在近处，那水珠是不是也被裹着，才没掉下来。",
+      "residentIds": [
+        "momo"
+      ],
+      "placeIds": [
+        "riverside"
       ]
     }
   ],
