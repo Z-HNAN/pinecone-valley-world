@@ -21,10 +21,10 @@
       "custom": "根据亲历的小事为邻居准备一份合心意的小礼物，不要求回礼"
     }
   ],
-  "day": 15,
+  "day": 16,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 15,
+  "dayOfSeason": 16,
   "weather": "薄雾",
   "residents": [
     {
@@ -76,7 +76,7 @@
     {
       "residentAId": "lina",
       "residentBId": "otto",
-      "score": 3
+      "score": 4
     },
     {
       "residentAId": "lina",
@@ -276,6 +276,19 @@
         "windbell_square"
       ],
       "file": "day-015.md"
+    },
+    {
+      "day": 16,
+      "title": "拢在耳后的那只手",
+      "weather": "薄雾",
+      "residentIds": [
+        "lina",
+        "otto"
+      ],
+      "placeIds": [
+        "bakery"
+      ],
+      "file": "day-016.md"
     }
   ]
 }
