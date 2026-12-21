@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "day": 15,
+  "day": 16,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 15,
+  "dayOfSeason": 16,
   "weather": "薄雾",
   "residents": [
     {
@@ -55,7 +55,7 @@
     {
       "residentAId": "lina",
       "residentBId": "otto",
-      "score": 3
+      "score": 4
     },
     {
       "residentAId": "lina",
@@ -315,6 +315,24 @@
       ],
       "placeIds": [
         "windbell_square"
+      ]
+    },
+    {
+      "day": 16,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 16,
+      "weather": "薄雾",
+      "type": "pair",
+      "story": "close",
+      "title": "拢在耳后的那只手",
+      "summary": "莉娜把窗边小桌上的碟子收进柜里，搬凳子坐回窗前，看雾气在玻璃上重新合拢；门外一个影子慢下来，是奥托抖着肩上的水气进来，要一块热的。她把雾里听短铃的事讲了：“退两步铃音就散，凑近才听得清。”奥托搓着手说：“我看不是雾压它，是雾把声音裹在近处，远的那点就找不着了。”莉娜于是把双手拢在耳后，请他退到窗边轻声说一句；他一照做，字字都清楚，她放下手笑着说：“原来是这么听。”",
+      "residentIds": [
+        "lina",
+        "otto"
+      ],
+      "placeIds": [
+        "bakery"
       ]
     }
   ],
