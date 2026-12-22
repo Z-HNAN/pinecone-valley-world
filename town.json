@@ -21,11 +21,11 @@
       "custom": "根据亲历的小事为邻居准备一份合心意的小礼物，不要求回礼"
     }
   ],
-  "day": 18,
+  "day": 19,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 18,
-  "weather": "薄雾",
+  "dayOfSeason": 19,
+  "weather": "多云",
   "residents": [
     {
       "id": "momo",
@@ -314,6 +314,18 @@
         "windbell_square"
       ],
       "file": "day-018.md"
+    },
+    {
+      "day": 19,
+      "title": "玻璃上擦出来的那一小块亮",
+      "weather": "多云",
+      "residentIds": [
+        "lina"
+      ],
+      "placeIds": [
+        "bakery"
+      ],
+      "file": "day-019.md"
     }
   ]
 }
