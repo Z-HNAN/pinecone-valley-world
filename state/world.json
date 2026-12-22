@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "day": 18,
+  "day": 19,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 18,
-  "weather": "薄雾",
+  "dayOfSeason": 19,
+  "weather": "多云",
   "residents": [
     {
       "id": "momo",
@@ -366,6 +366,22 @@
       ],
       "placeIds": [
         "windbell_square"
+      ]
+    },
+    {
+      "day": 19,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 19,
+      "weather": "多云",
+      "type": "solo",
+      "title": "玻璃上擦出来的那一小块亮",
+      "summary": "第一炉还在炉里慢慢发着，莉娜把窗边那面糊了一冬的面粉雾气擦出一小块透亮，好让光照进来。她推开窗透气，窗框上头的合页“吱”了一声，她抬手按住那一小块铁片再推一次，声音就闷在掌心里，松开手时她小声说：“原来是这儿在响。”她把抹布搭在窗台上，没有去找工具，继续擦剩下的，那块亮的地方看得见外头的天色了。",
+      "residentIds": [
+        "lina"
+      ],
+      "placeIds": [
+        "bakery"
       ]
     }
   ],
