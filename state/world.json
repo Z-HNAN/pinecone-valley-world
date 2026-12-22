@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "day": 17,
+  "day": 18,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 17,
+  "dayOfSeason": 18,
   "weather": "薄雾",
   "residents": [
     {
@@ -60,7 +60,7 @@
     {
       "residentAId": "lina",
       "residentBId": "momo",
-      "score": 1
+      "score": 2
     },
     {
       "residentAId": "momo",
@@ -349,6 +349,23 @@
       ],
       "placeIds": [
         "riverside"
+      ]
+    },
+    {
+      "day": 18,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 18,
+      "weather": "薄雾",
+      "type": "pair",
+      "title": "先尝一口，再问咸淡",
+      "summary": "莉娜端着热茶和一块芝麻饼到风铃广场的长椅上坐下，本想把另一块用纸包好，等回头再问咸淡。她看见小狐正把薄纸撕成细条挂在牌缝和椅边，便先把纸包打开推过去。小狐咬了一口说：“芝麻味是嚼到第二下才出来的，现在正好。”莉娜听得也撕了半块自己尝，把留着的那块放回纸包：“那就趁热吃，凉了怕是只剩甜。”",
+      "residentIds": [
+        "lina",
+        "momo"
+      ],
+      "placeIds": [
+        "windbell_square"
       ]
     }
   ],
