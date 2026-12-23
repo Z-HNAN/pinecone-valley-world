@@ -21,11 +21,11 @@
       "custom": "根据亲历的小事为邻居准备一份合心意的小礼物，不要求回礼"
     }
   ],
-  "day": 19,
+  "day": 20,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 19,
-  "weather": "多云",
+  "dayOfSeason": 20,
+  "weather": "薄雾",
   "residents": [
     {
       "id": "momo",
@@ -81,7 +81,7 @@
     {
       "residentAId": "lina",
       "residentBId": "momo",
-      "score": 2
+      "score": 3
     },
     {
       "residentAId": "momo",
@@ -326,6 +326,19 @@
         "bakery"
       ],
       "file": "day-019.md"
+    },
+    {
+      "day": 20,
+      "title": "水到底是凉的，还是雾的缘故",
+      "weather": "薄雾",
+      "residentIds": [
+        "lina",
+        "momo"
+      ],
+      "placeIds": [
+        "riverside"
+      ],
+      "file": "day-020.md"
     }
   ]
 }
