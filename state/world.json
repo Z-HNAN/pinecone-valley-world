@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "day": 19,
+  "day": 20,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 19,
-  "weather": "多云",
+  "dayOfSeason": 20,
+  "weather": "薄雾",
   "residents": [
     {
       "id": "momo",
@@ -60,7 +60,7 @@
     {
       "residentAId": "lina",
       "residentBId": "momo",
-      "score": 2
+      "score": 3
     },
     {
       "residentAId": "momo",
@@ -382,6 +382,23 @@
       ],
       "placeIds": [
         "bakery"
+      ]
+    },
+    {
+      "day": 20,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 20,
+      "weather": "薄雾",
+      "type": "pair",
+      "title": "水到底是凉的，还是雾的缘故",
+      "summary": "莉娜清早走到河边，蹲在平石边把指尖伸进浅水，抽出来后搓了搓，问旁边编草圈的小狐：“雾天的水，是不是一整天都这个凉法？”小狐抬头应道：“我只摸过清早的，太阳出来以后就没试过了。”莉娜点点头，把手又伸进去浸了一会儿，才慢慢站起来听水声。",
+      "residentIds": [
+        "lina",
+        "momo"
+      ],
+      "placeIds": [
+        "riverside"
       ]
     }
   ],
