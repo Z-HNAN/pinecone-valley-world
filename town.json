@@ -21,11 +21,11 @@
       "custom": "根据亲历的小事为邻居准备一份合心意的小礼物，不要求回礼"
     }
   ],
-  "day": 20,
+  "day": 21,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 20,
-  "weather": "薄雾",
+  "dayOfSeason": 21,
+  "weather": "晴",
   "residents": [
     {
       "id": "momo",
@@ -339,6 +339,18 @@
         "riverside"
       ],
       "file": "day-020.md"
+    },
+    {
+      "day": 21,
+      "title": "晒卷了边的那些纸条",
+      "weather": "晴",
+      "residentIds": [
+        "momo"
+      ],
+      "placeIds": [
+        "windbell_square"
+      ],
+      "file": "day-021.md"
     }
   ]
 }
