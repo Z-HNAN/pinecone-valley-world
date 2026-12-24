@@ -14,3 +14,7 @@ day-013.png
 day-014.png
 day-015.png
 day-016.png
+day-017.png
+day-018.png
+day-019.png
+day-020.png
