@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "day": 21,
+  "day": 22,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 21,
-  "weather": "晴",
+  "dayOfSeason": 22,
+  "weather": "多云",
   "residents": [
     {
       "id": "momo",
@@ -415,6 +415,22 @@
       ],
       "placeIds": [
         "windbell_square"
+      ]
+    },
+    {
+      "day": 22,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 22,
+      "weather": "多云",
+      "type": "solo",
+      "title": "手指在桌沿比划那几根歪柳条",
+      "summary": "奥托在面包店窗边坐下，掰开一块还热的吃，吃到一半忍不住用指头在桌沿比划那几根插得歪斜的柳条，算着哪一根只要往外挪半步就正了。他把手收回膝上，又咬了一口，低声说：“不是自己插的，还是先问明白再说。”心里惦记着哪天碰上人打听那块地是谁弄的。",
+      "residentIds": [
+        "otto"
+      ],
+      "placeIds": [
+        "bakery"
       ]
     }
   ],
