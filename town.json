@@ -21,11 +21,11 @@
       "custom": "根据亲历的小事为邻居准备一份合心意的小礼物，不要求回礼"
     }
   ],
-  "day": 21,
+  "day": 22,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 21,
-  "weather": "晴",
+  "dayOfSeason": 22,
+  "weather": "多云",
   "residents": [
     {
       "id": "momo",
@@ -351,6 +351,18 @@
         "windbell_square"
       ],
       "file": "day-021.md"
+    },
+    {
+      "day": 22,
+      "title": "手指在桌沿比划那几根歪柳条",
+      "weather": "多云",
+      "residentIds": [
+        "otto"
+      ],
+      "placeIds": [
+        "bakery"
+      ],
+      "file": "day-022.md"
     }
   ]
 }
