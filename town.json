@@ -21,11 +21,11 @@
       "custom": "根据亲历的小事为邻居准备一份合心意的小礼物，不要求回礼"
     }
   ],
-  "day": 23,
+  "day": 24,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 23,
-  "weather": "晴",
+  "dayOfSeason": 24,
+  "weather": "小雨",
   "residents": [
     {
       "id": "momo",
@@ -70,6 +70,11 @@
       "id": "windbell_square",
       "name": "风铃广场",
       "description": "小镇居民常路过的广场，木牌旁挂着几串旧风铃，边上有长椅；适合停步、歇脚或分享手边的小发现。"
+    },
+    {
+      "id": "herb_corner",
+      "name": "香草角",
+      "description": "镇子东边坡道旁的一小片公共香草地，用旧柳条潦草围着，插着一块没上漆的手写木牌。地里种着几种随手可掐的香草，边上有一只接雨水的小罐和一条搬来的旧长凳。没有专人照看，路过的人顺手松土、浇水，或者只是坐下闻闻气味；薄雾天和雨后，草叶上的水会很久才干。"
     }
   ],
   "relationships": [
@@ -86,7 +91,7 @@
     {
       "residentAId": "momo",
       "residentBId": "otto",
-      "score": 3
+      "score": 4
     }
   ],
   "stories": [
@@ -375,6 +380,19 @@
         "riverside"
       ],
       "file": "day-023.md"
+    },
+    {
+      "day": 24,
+      "title": "湿了的木牌会不会把字吃淡",
+      "weather": "小雨",
+      "residentIds": [
+        "momo",
+        "otto"
+      ],
+      "placeIds": [
+        "windbell_square"
+      ],
+      "file": "day-024.md"
     }
   ]
 }
