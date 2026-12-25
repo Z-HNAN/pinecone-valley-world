@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "day": 22,
+  "day": 23,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 22,
-  "weather": "多云",
+  "dayOfSeason": 23,
+  "weather": "晴",
   "residents": [
     {
       "id": "momo",
@@ -431,6 +431,22 @@
       ],
       "placeIds": [
         "bakery"
+      ]
+    },
+    {
+      "day": 23,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 23,
+      "weather": "晴",
+      "type": "solo",
+      "title": "面包吃完了，鞋还留在石头上",
+      "summary": "奥托把一块面包和一小罐水摆在平石上，坐着慢慢吃完，掉在手心的碎屑顺手拨进石缝。吃完了他没急着穿鞋，挽起裤脚站进浅水，水刚没过脚踝，凉意一层层爬上来，他低头看着被水推得一晃一晃的影子，低声说：“比想的浅，也比想的凉。”",
+      "residentIds": [
+        "otto"
+      ],
+      "placeIds": [
+        "riverside"
       ]
     }
   ],
