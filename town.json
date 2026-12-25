@@ -21,11 +21,11 @@
       "custom": "根据亲历的小事为邻居准备一份合心意的小礼物，不要求回礼"
     }
   ],
-  "day": 22,
+  "day": 23,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 22,
-  "weather": "多云",
+  "dayOfSeason": 23,
+  "weather": "晴",
   "residents": [
     {
       "id": "momo",
@@ -363,6 +363,18 @@
         "bakery"
       ],
       "file": "day-022.md"
+    },
+    {
+      "day": 23,
+      "title": "面包吃完了，鞋还留在石头上",
+      "weather": "晴",
+      "residentIds": [
+        "otto"
+      ],
+      "placeIds": [
+        "riverside"
+      ],
+      "file": "day-023.md"
     }
   ]
 }
