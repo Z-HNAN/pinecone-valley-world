@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "day": 24,
+  "day": 25,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 24,
-  "weather": "小雨",
+  "dayOfSeason": 25,
+  "weather": "晴",
   "residents": [
     {
       "id": "momo",
@@ -469,6 +469,23 @@
       ],
       "placeIds": [
         "windbell_square"
+      ]
+    },
+    {
+      "day": 25,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 25,
+      "weather": "晴",
+      "type": "solo",
+      "story": "goal",
+      "title": "空茶杯捂住的香草味",
+      "summary": "午后莉娜带一只空茶杯到香草角，先看清木牌上写着可以随手掐，才掐下两片香草叶在掌心揉热，把杯口扣在掌上闷了一会儿。揭开时她把杯沿凑近闻，说：“有一点，比在手里时淡。”她把杯子扣着放好，跟自己说：明早再闻，若杯壁上还带这点味，这法子就算成。",
+      "residentIds": [
+        "lina"
+      ],
+      "placeIds": [
+        "herb_corner"
       ]
     }
   ],
