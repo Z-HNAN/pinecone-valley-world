@@ -21,11 +21,11 @@
       "custom": "根据亲历的小事为邻居准备一份合心意的小礼物，不要求回礼"
     }
   ],
-  "day": 24,
+  "day": 25,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 24,
-  "weather": "小雨",
+  "dayOfSeason": 25,
+  "weather": "晴",
   "residents": [
     {
       "id": "momo",
@@ -393,6 +393,18 @@
         "windbell_square"
       ],
       "file": "day-024.md"
+    },
+    {
+      "day": 25,
+      "title": "空茶杯捂住的香草味",
+      "weather": "晴",
+      "residentIds": [
+        "lina"
+      ],
+      "placeIds": [
+        "herb_corner"
+      ],
+      "file": "day-025.md"
     }
   ]
 }
