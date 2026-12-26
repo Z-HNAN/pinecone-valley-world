@@ -21,10 +21,10 @@
       "custom": "根据亲历的小事为邻居准备一份合心意的小礼物，不要求回礼"
     }
   ],
-  "day": 25,
+  "day": 26,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 25,
+  "dayOfSeason": 26,
   "weather": "晴",
   "residents": [
     {
@@ -405,6 +405,18 @@
         "herb_corner"
       ],
       "file": "day-025.md"
+    },
+    {
+      "day": 26,
+      "title": "凑得很近才闻见的那一点",
+      "weather": "晴",
+      "residentIds": [
+        "lina"
+      ],
+      "placeIds": [
+        "herb_corner"
+      ],
+      "file": "day-026.md"
     }
   ]
 }
