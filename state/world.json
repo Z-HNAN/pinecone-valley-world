@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "day": 26,
+  "day": 27,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 26,
-  "weather": "晴",
+  "dayOfSeason": 27,
+  "weather": "薄雾",
   "residents": [
     {
       "id": "momo",
@@ -500,6 +500,22 @@
       "summary": "莉娜清早到香草角，掀开扣了一夜的茶杯，把杯沿凑到鼻尖，得贴得很近才闻到一丝草味，她低声说：“比昨天揭盖那会儿还淡。”她再掐下两片叶子，这回在掌心多揉了一阵才扣回杯口，手掌一直捂着没松开，蹲在旧长凳边等着。",
       "residentIds": [
         "lina"
+      ],
+      "placeIds": [
+        "herb_corner"
+      ]
+    },
+    {
+      "day": 27,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 27,
+      "weather": "薄雾",
+      "type": "solo",
+      "title": "雨水罐里漂着的那几片落叶",
+      "summary": "香草角的手写木牌被雾打得字迹发深，柳条围边的草叶上挂着水，小狐没去看木牌，在旧长凳边蹲下来，把接雨水的小罐里漂着的几片落叶捞出来，一片片摆在凳沿上。她捏起最厚的那片对着雾光看：“外头是透了，这块心还发白。”她心里想着前两日莉娜用空杯子扣香草的事，回头碰上要问问那点味到底留住没有。",
+      "residentIds": [
+        "momo"
       ],
       "placeIds": [
         "herb_corner"
