@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "day": 28,
+  "day": 29,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 28,
+  "dayOfSeason": 29,
   "weather": "多云",
   "residents": [
     {
@@ -65,7 +65,7 @@
     {
       "residentAId": "lina",
       "residentBId": "momo",
-      "score": 3
+      "score": 4
     },
     {
       "residentAId": "momo",
@@ -535,6 +535,23 @@
       ],
       "placeIds": [
         "herb_corner"
+      ]
+    },
+    {
+      "day": 29,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 29,
+      "weather": "多云",
+      "type": "pair",
+      "title": "那只杯子后来还留没留住味",
+      "summary": "小狐趁面包刚出炉的热气散了些，在窗边小桌坐下，问莉娜前两天扣过香草的那只杯子第二天还闻不闻得出味。莉娜把抹布搭在臂上想了想：“杯壁上第二天只剩一丝，也许是我在手里揉得太狠，味都散在掌心上了。”小狐从口袋里摸出两片压得有点平的香草叶放在桌上：“那要是不揉，整片扣下去呢？”莉娜把杯口倒扣在整片叶子上，两个人就守着那只杯子先聊起别的。",
+      "residentIds": [
+        "momo",
+        "lina"
+      ],
+      "placeIds": [
+        "bakery"
       ]
     }
   ],
