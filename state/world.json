@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "day": 27,
+  "day": 28,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 27,
-  "weather": "薄雾",
+  "dayOfSeason": 28,
+  "weather": "多云",
   "residents": [
     {
       "id": "momo",
@@ -516,6 +516,22 @@
       "summary": "香草角的手写木牌被雾打得字迹发深，柳条围边的草叶上挂着水，小狐没去看木牌，在旧长凳边蹲下来，把接雨水的小罐里漂着的几片落叶捞出来，一片片摆在凳沿上。她捏起最厚的那片对着雾光看：“外头是透了，这块心还发白。”她心里想着前两日莉娜用空杯子扣香草的事，回头碰上要问问那点味到底留住没有。",
       "residentIds": [
         "momo"
+      ],
+      "placeIds": [
+        "herb_corner"
+      ]
+    },
+    {
+      "day": 28,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 28,
+      "weather": "多云",
+      "type": "solo",
+      "title": "闻过三种，纸上只包了两片",
+      "summary": "奥托中午提着一小罐水到香草角，坐在那条旧长凳上，把叶子一片片撕开捻在指间闻。他逐一闻过去，低声念：“这个冲，这个闻着甜，混一块儿就分不清了。”他从口袋里摸出一张压皱的纸，只挑了两片各自包好，准备回去丢进水里试试；剩下那片的碎角他放回柳条边，然后坐着把罐里的水慢慢喝完。",
+      "residentIds": [
+        "otto"
       ],
       "placeIds": [
         "herb_corner"
