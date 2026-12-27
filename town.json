@@ -21,11 +21,11 @@
       "custom": "根据亲历的小事为邻居准备一份合心意的小礼物，不要求回礼"
     }
   ],
-  "day": 26,
+  "day": 27,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 26,
-  "weather": "晴",
+  "dayOfSeason": 27,
+  "weather": "薄雾",
   "residents": [
     {
       "id": "momo",
@@ -417,6 +417,18 @@
         "herb_corner"
       ],
       "file": "day-026.md"
+    },
+    {
+      "day": 27,
+      "title": "雨水罐里漂着的那几片落叶",
+      "weather": "薄雾",
+      "residentIds": [
+        "momo"
+      ],
+      "placeIds": [
+        "herb_corner"
+      ],
+      "file": "day-027.md"
     }
   ]
 }
