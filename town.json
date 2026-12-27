@@ -21,11 +21,11 @@
       "custom": "根据亲历的小事为邻居准备一份合心意的小礼物，不要求回礼"
     }
   ],
-  "day": 27,
+  "day": 28,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 27,
-  "weather": "薄雾",
+  "dayOfSeason": 28,
+  "weather": "多云",
   "residents": [
     {
       "id": "momo",
@@ -429,6 +429,18 @@
         "herb_corner"
       ],
       "file": "day-027.md"
+    },
+    {
+      "day": 28,
+      "title": "闻过三种，纸上只包了两片",
+      "weather": "多云",
+      "residentIds": [
+        "otto"
+      ],
+      "placeIds": [
+        "herb_corner"
+      ],
+      "file": "day-028.md"
     }
   ]
 }
