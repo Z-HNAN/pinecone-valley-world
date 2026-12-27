@@ -21,10 +21,10 @@
       "custom": "根据亲历的小事为邻居准备一份合心意的小礼物，不要求回礼"
     }
   ],
-  "day": 28,
+  "day": 29,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 28,
+  "dayOfSeason": 29,
   "weather": "多云",
   "residents": [
     {
@@ -86,7 +86,7 @@
     {
       "residentAId": "lina",
       "residentBId": "momo",
-      "score": 3
+      "score": 4
     },
     {
       "residentAId": "momo",
@@ -441,6 +441,19 @@
         "herb_corner"
       ],
       "file": "day-028.md"
+    },
+    {
+      "day": 29,
+      "title": "那只杯子后来还留没留住味",
+      "weather": "多云",
+      "residentIds": [
+        "momo",
+        "lina"
+      ],
+      "placeIds": [
+        "bakery"
+      ],
+      "file": "day-029.md"
     }
   ]
 }
