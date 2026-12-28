@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "day": 29,
+  "day": 30,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 29,
-  "weather": "多云",
+  "dayOfSeason": 30,
+  "weather": "小雨",
   "residents": [
     {
       "id": "momo",
@@ -70,7 +70,7 @@
     {
       "residentAId": "momo",
       "residentBId": "otto",
-      "score": 4
+      "score": 5
     }
   ],
   "history": [
@@ -552,6 +552,23 @@
       ],
       "placeIds": [
         "bakery"
+      ]
+    },
+    {
+      "day": 30,
+      "year": 1,
+      "season": "spring",
+      "dayOfSeason": 30,
+      "weather": "小雨",
+      "type": "pair",
+      "title": "雨里哪一串响得发闷",
+      "summary": "奥托带一小截麻绳到风铃广场，在木牌旁把几串旧风铃的挂绳一根根捏过，摸到最松的那根时没急着换，抬头问撑着伞站在旁边的小狐：“你听哪一串最闷？”小狐把伞往长椅那边斜了斜，侧头听了一会儿说：“最上头那串，雨一打就只剩噗噗的声，像被捂住了。”奥托把新麻绳先绕在手腕上，蹲回去又捏了捏那根旧绳，没马上解开。",
+      "residentIds": [
+        "momo",
+        "otto"
+      ],
+      "placeIds": [
+        "windbell_square"
       ]
     }
   ],
