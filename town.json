@@ -21,11 +21,11 @@
       "custom": "根据亲历的小事为邻居准备一份合心意的小礼物，不要求回礼"
     }
   ],
-  "day": 29,
+  "day": 30,
   "year": 1,
   "season": "spring",
-  "dayOfSeason": 29,
-  "weather": "多云",
+  "dayOfSeason": 30,
+  "weather": "小雨",
   "residents": [
     {
       "id": "momo",
@@ -91,7 +91,7 @@
     {
       "residentAId": "momo",
       "residentBId": "otto",
-      "score": 4
+      "score": 5
     }
   ],
   "stories": [
@@ -454,6 +454,19 @@
         "bakery"
       ],
       "file": "day-029.md"
+    },
+    {
+      "day": 30,
+      "title": "雨里哪一串响得发闷",
+      "weather": "小雨",
+      "residentIds": [
+        "momo",
+        "otto"
+      ],
+      "placeIds": [
+        "windbell_square"
+      ],
+      "file": "day-030.md"
     }
   ]
 }
