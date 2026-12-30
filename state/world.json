@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "day": 30,
+  "day": 31,
   "year": 1,
-  "season": "spring",
-  "dayOfSeason": 30,
-  "weather": "小雨",
+  "season": "summer",
+  "dayOfSeason": 1,
+  "weather": "雷阵雨",
   "residents": [
     {
       "id": "momo",
@@ -60,7 +60,7 @@
     {
       "residentAId": "lina",
       "residentBId": "otto",
-      "score": 4
+      "score": 5
     },
     {
       "residentAId": "lina",
@@ -570,7 +570,35 @@
       "placeIds": [
         "windbell_square"
       ]
+    },
+    {
+      "day": 31,
+      "year": 1,
+      "season": "summer",
+      "dayOfSeason": 1,
+      "weather": "雷阵雨",
+      "type": "pair",
+      "title": "揉到一半，会不会先停一停",
+      "summary": "雷阵雨下得急，奥托没往回走，进面包店要了一块点心坐下慢慢吃。吃到一半，他朝操作台边的莉娜问：“你揉面揉到一半，会不会先停下来摸一摸，再接着揉？”莉娜把手在围裙上擦了擦，认真回想自己的顺序，说自己是觉得面团发紧了才停手，接着又反问他，修东西时是不是也得先放下手上的活儿看一会儿。两人就在雨声里聊了一阵。",
+      "residentIds": [
+        "otto",
+        "lina"
+      ],
+      "placeIds": [
+        "bakery"
+      ]
     }
   ],
-  "note": null
+  "note": {
+    "type": "resident_interest",
+    "status": "pending",
+    "createdDay": 30,
+    "targetDay": 33,
+    "title": "先停一下，再接着做",
+    "content": "奥托开始留意不同人做事时的节奏：有人先慢慢看一会儿，有人做到一半会停手想想，也有人手上很快却总在同一个地方放慢。这个兴趣先停留在几句随口的询问里，等别人愿意讲讲自己的顺手方法，再慢慢成为可聊的话题。",
+    "payload": {
+      "residentId": "otto",
+      "interest": "留意不同人做事时的节奏和各自顺手的小方法"
+    }
+  }
 }
