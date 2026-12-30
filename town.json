@@ -21,11 +21,11 @@
       "custom": "根据亲历的小事为邻居准备一份合心意的小礼物，不要求回礼"
     }
   ],
-  "day": 30,
+  "day": 31,
   "year": 1,
-  "season": "spring",
-  "dayOfSeason": 30,
-  "weather": "小雨",
+  "season": "summer",
+  "dayOfSeason": 1,
+  "weather": "雷阵雨",
   "residents": [
     {
       "id": "momo",
@@ -81,7 +81,7 @@
     {
       "residentAId": "lina",
       "residentBId": "otto",
-      "score": 4
+      "score": 5
     },
     {
       "residentAId": "lina",
@@ -467,6 +467,19 @@
         "windbell_square"
       ],
       "file": "day-030.md"
+    },
+    {
+      "day": 31,
+      "title": "揉到一半，会不会先停一停",
+      "weather": "雷阵雨",
+      "residentIds": [
+        "otto",
+        "lina"
+      ],
+      "placeIds": [
+        "bakery"
+      ],
+      "file": "day-031.md"
     }
   ]
 }
