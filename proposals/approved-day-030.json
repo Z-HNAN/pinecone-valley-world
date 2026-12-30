@@ -1,0 +1,17 @@
+{
+  "worldId": "pinecone-spring",
+  "baseDay": 30,
+  "index": 2,
+  "note": {
+    "type": "resident_interest",
+    "status": "pending",
+    "createdDay": 30,
+    "targetDay": 33,
+    "title": "先停一下，再接着做",
+    "content": "奥托开始留意不同人做事时的节奏：有人先慢慢看一会儿，有人做到一半会停手想想，也有人手上很快却总在同一个地方放慢。这个兴趣先停留在几句随口的询问里，等别人愿意讲讲自己的顺手方法，再慢慢成为可聊的话题。",
+    "payload": {
+      "residentId": "otto",
+      "interest": "留意不同人做事时的节奏和各自顺手的小方法"
+    }
+  }
+}
