@@ -21,11 +21,11 @@
       "custom": "根据亲历的小事为邻居准备一份合心意的小礼物，不要求回礼"
     }
   ],
-  "day": 31,
+  "day": 32,
   "year": 1,
   "season": "summer",
-  "dayOfSeason": 1,
-  "weather": "雷阵雨",
+  "dayOfSeason": 2,
+  "weather": "炎热",
   "residents": [
     {
       "id": "momo",
@@ -480,6 +480,18 @@
         "bakery"
       ],
       "file": "day-031.md"
+    },
+    {
+      "day": 32,
+      "title": "石头捂热了就翻个面",
+      "weather": "炎热",
+      "residentIds": [
+        "momo"
+      ],
+      "placeIds": [
+        "windbell_square"
+      ],
+      "file": "day-032.md"
     }
   ]
 }
