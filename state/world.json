@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "day": 31,
+  "day": 32,
   "year": 1,
   "season": "summer",
-  "dayOfSeason": 1,
-  "weather": "雷阵雨",
+  "dayOfSeason": 2,
+  "weather": "炎热",
   "residents": [
     {
       "id": "momo",
@@ -586,6 +586,22 @@
       ],
       "placeIds": [
         "bakery"
+      ]
+    },
+    {
+      "day": 32,
+      "year": 1,
+      "season": "summer",
+      "dayOfSeason": 2,
+      "weather": "炎热",
+      "type": "solo",
+      "title": "石头捂热了就翻个面",
+      "summary": "午后热得厉害，小狐坐在风铃广场木牌旁的阴凉里，把一块凉石头握在手心，捂热了就翻个面。她盯着木牌边缘被太阳晒出的一丝细缝，用指甲沿缝轻轻划了一下，低声说：“这么细，还不到裂开的时候。”她心里记着这处阴凉到下午都待得住，回头碰上莉娜要提一句。",
+      "residentIds": [
+        "momo"
+      ],
+      "placeIds": [
+        "windbell_square"
       ]
     }
   ],
