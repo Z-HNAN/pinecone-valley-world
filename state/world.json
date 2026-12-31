@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "day": 32,
+  "day": 33,
   "year": 1,
   "season": "summer",
-  "dayOfSeason": 2,
-  "weather": "炎热",
+  "dayOfSeason": 3,
+  "weather": "晴",
   "residents": [
     {
       "id": "momo",
@@ -31,7 +31,10 @@
       "species": "河狸",
       "personality": "健谈、手巧、喜欢修东西",
       "job": "木匠",
-      "description": "是手巧的木匠，但并非每天都修东西。工作之外喜欢尝新点心、和熟人聊几句，也愿意在河边消磨一段没有安排的时间。"
+      "description": "是手巧的木匠，但并非每天都修东西。工作之外喜欢尝新点心、和熟人聊几句，也愿意在河边消磨一段没有安排的时间。",
+      "interests": [
+        "留意不同人做事时的节奏和各自顺手的小方法"
+      ]
     }
   ],
   "places": [
@@ -603,18 +606,23 @@
       "placeIds": [
         "windbell_square"
       ]
+    },
+    {
+      "day": 33,
+      "year": 1,
+      "season": "summer",
+      "dayOfSeason": 3,
+      "weather": "晴",
+      "type": "solo",
+      "title": "挪罐子之前，他也先停了一下",
+      "summary": "午后热得发闷，奥托端着凉水罐坐到风铃广场木牌旁的阴凉里，听风铃在干天里一串串响得清亮，比雨天干脆得多。他把罐子搁在膝边晾手腕，抬起来又放下，来回两次，忽然发现自己每次动手前都要先停半拍，低声念：“原来我也是这样。”前两日他问过莉娜揉面时是怎么停手的，这会儿心里更留了意：回头遇上谁，得问问人家手上的节奏是从哪一刻起的。",
+      "residentIds": [
+        "otto"
+      ],
+      "placeIds": [
+        "windbell_square"
+      ]
     }
   ],
-  "note": {
-    "type": "resident_interest",
-    "status": "pending",
-    "createdDay": 30,
-    "targetDay": 33,
-    "title": "先停一下，再接着做",
-    "content": "奥托开始留意不同人做事时的节奏：有人先慢慢看一会儿，有人做到一半会停手想想，也有人手上很快却总在同一个地方放慢。这个兴趣先停留在几句随口的询问里，等别人愿意讲讲自己的顺手方法，再慢慢成为可聊的话题。",
-    "payload": {
-      "residentId": "otto",
-      "interest": "留意不同人做事时的节奏和各自顺手的小方法"
-    }
-  }
+  "note": null
 }
