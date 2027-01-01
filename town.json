@@ -21,11 +21,11 @@
       "custom": "根据亲历的小事为邻居准备一份合心意的小礼物，不要求回礼"
     }
   ],
-  "day": 35,
+  "day": 36,
   "year": 1,
   "season": "summer",
-  "dayOfSeason": 5,
-  "weather": "雷阵雨",
+  "dayOfSeason": 6,
+  "weather": "炎热",
   "residents": [
     {
       "id": "momo",
@@ -94,7 +94,7 @@
     {
       "residentAId": "momo",
       "residentBId": "otto",
-      "score": 5
+      "score": 6
     }
   ],
   "stories": [
@@ -532,6 +532,19 @@
         "bakery"
       ],
       "file": "day-035.md"
+    },
+    {
+      "day": 36,
+      "title": "水刚能推动脚踝的那条线",
+      "weather": "炎热",
+      "residentIds": [
+        "momo",
+        "otto"
+      ],
+      "placeIds": [
+        "riverside"
+      ],
+      "file": "day-036.md"
     }
   ]
 }
