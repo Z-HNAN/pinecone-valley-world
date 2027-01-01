@@ -21,10 +21,10 @@
       "custom": "根据亲历的小事为邻居准备一份合心意的小礼物，不要求回礼"
     }
   ],
-  "day": 33,
+  "day": 34,
   "year": 1,
   "season": "summer",
-  "dayOfSeason": 3,
+  "dayOfSeason": 4,
   "weather": "晴",
   "residents": [
     {
@@ -84,7 +84,7 @@
     {
       "residentAId": "lina",
       "residentBId": "otto",
-      "score": 5
+      "score": 6
     },
     {
       "residentAId": "lina",
@@ -507,6 +507,19 @@
         "windbell_square"
       ],
       "file": "day-033.md"
+    },
+    {
+      "day": 34,
+      "title": "泡开的那点味，算不算留住了",
+      "weather": "晴",
+      "residentIds": [
+        "otto",
+        "lina"
+      ],
+      "placeIds": [
+        "bakery"
+      ],
+      "file": "day-034.md"
     }
   ]
 }
