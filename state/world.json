@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "day": 35,
+  "day": 36,
   "year": 1,
   "season": "summer",
-  "dayOfSeason": 5,
-  "weather": "雷阵雨",
+  "dayOfSeason": 6,
+  "weather": "炎热",
   "residents": [
     {
       "id": "momo",
@@ -73,7 +73,7 @@
     {
       "residentAId": "momo",
       "residentBId": "otto",
-      "score": 5
+      "score": 6
     }
   ],
   "history": [
@@ -654,6 +654,23 @@
       ],
       "placeIds": [
         "bakery"
+      ]
+    },
+    {
+      "day": 36,
+      "year": 1,
+      "season": "summer",
+      "dayOfSeason": 6,
+      "weather": "炎热",
+      "type": "pair",
+      "title": "水刚能推动脚踝的那条线",
+      "summary": "小狐坐在河边平石边沿，把脚一点点探进浅水，挪到水刚能推动脚踝时又收回来。奥托蹲在旁边，用几颗圆石围出巴掌大的一圈水，一捧捧舀干，数着水渗回来要舀到第几下，抬头问：“你这水到哪儿才开始推人？”小狐把脚搭回石沿：“就这儿，再往外半步就推得动了。”她低头看他数到第六下，圈里才重新积满。",
+      "residentIds": [
+        "momo",
+        "otto"
+      ],
+      "placeIds": [
+        "riverside"
       ]
     }
   ],
