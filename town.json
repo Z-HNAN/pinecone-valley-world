@@ -21,11 +21,11 @@
       "custom": "根据亲历的小事为邻居准备一份合心意的小礼物，不要求回礼"
     }
   ],
-  "day": 34,
+  "day": 35,
   "year": 1,
   "season": "summer",
-  "dayOfSeason": 4,
-  "weather": "晴",
+  "dayOfSeason": 5,
+  "weather": "雷阵雨",
   "residents": [
     {
       "id": "momo",
@@ -520,6 +520,18 @@
         "bakery"
       ],
       "file": "day-034.md"
+    },
+    {
+      "day": 35,
+      "title": "先垫一块干面片",
+      "weather": "雷阵雨",
+      "residentIds": [
+        "lina"
+      ],
+      "placeIds": [
+        "bakery"
+      ],
+      "file": "day-035.md"
     }
   ]
 }
