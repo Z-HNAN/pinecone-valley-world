@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "day": 33,
+  "day": 34,
   "year": 1,
   "season": "summer",
-  "dayOfSeason": 3,
+  "dayOfSeason": 4,
   "weather": "晴",
   "residents": [
     {
@@ -63,7 +63,7 @@
     {
       "residentAId": "lina",
       "residentBId": "otto",
-      "score": 5
+      "score": 6
     },
     {
       "residentAId": "lina",
@@ -621,6 +621,23 @@
       ],
       "placeIds": [
         "windbell_square"
+      ]
+    },
+    {
+      "day": 34,
+      "year": 1,
+      "season": "summer",
+      "dayOfSeason": 4,
+      "weather": "晴",
+      "type": "pair",
+      "title": "泡开的那点味，算不算留住了",
+      "summary": "奥托上午收工前拐进面包店，买了一块点心要了杯热水，坐到窗边小桌，把皱纸上包的那片香草叶丢进杯里等它泡开，凑近尝了一口，问正把面包边收进纸包的莉娜：“这样泡出来的这点味，你看着算不算留住了？”莉娜走过来低头闻了闻杯口，说：“闻着像有一股，喝下去怕是淡，我扣了一夜的杯子也是这样。”奥托没急着说话，把杯子转了半圈又喝了一口。",
+      "residentIds": [
+        "otto",
+        "lina"
+      ],
+      "placeIds": [
+        "bakery"
       ]
     }
   ],
