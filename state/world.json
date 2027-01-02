@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "day": 36,
+  "day": 37,
   "year": 1,
   "season": "summer",
-  "dayOfSeason": 6,
+  "dayOfSeason": 7,
   "weather": "炎热",
   "residents": [
     {
@@ -671,6 +671,22 @@
       ],
       "placeIds": [
         "riverside"
+      ]
+    },
+    {
+      "day": 37,
+      "year": 1,
+      "season": "summer",
+      "dayOfSeason": 7,
+      "weather": "炎热",
+      "type": "solo",
+      "title": "凉透的点心，坐在晒热的香草旁嚼",
+      "summary": "天太热，莉娜一早收炉，午后挑了几块少放糖的点心端到香草角，在旧长凳上坐下慢慢嚼。太阳把草叶晒出一股闷闷的甜味，她捏起一块嚼了两下，低声说：“糖放得少，凉透了才嚼得出麦子的味。”说完往凳子另一头挪了挪，伸手按了按凳面，试着摸出哪一头还晒着。",
+      "residentIds": [
+        "lina"
+      ],
+      "placeIds": [
+        "herb_corner"
       ]
     }
   ],
