@@ -21,10 +21,10 @@
       "custom": "根据亲历的小事为邻居准备一份合心意的小礼物，不要求回礼"
     }
   ],
-  "day": 36,
+  "day": 37,
   "year": 1,
   "season": "summer",
-  "dayOfSeason": 6,
+  "dayOfSeason": 7,
   "weather": "炎热",
   "residents": [
     {
@@ -545,6 +545,18 @@
         "riverside"
       ],
       "file": "day-036.md"
+    },
+    {
+      "day": 37,
+      "title": "凉透的点心，坐在晒热的香草旁嚼",
+      "weather": "炎热",
+      "residentIds": [
+        "lina"
+      ],
+      "placeIds": [
+        "herb_corner"
+      ],
+      "file": "day-037.md"
     }
   ]
 }
